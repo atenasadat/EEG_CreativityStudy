@@ -1,0 +1,7 @@
+{
+  "original_theta_alpha_statistics_reproduced_exactly": true,
+  "original_posterior_alpha_reproduced": true,
+  "excluded_statistics_reproduced_from_same_fresh_arrays": true,
+  "original_positive_differences": 11,
+  "excluded_positive_differences": 9
+}

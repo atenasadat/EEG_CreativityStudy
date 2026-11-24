@@ -1,0 +1,90 @@
+
+WHOLE-SESSION rPSD
+Matched subjects/files: N=19
+Baseline correction first for task conditions; baseline files are not baseline-corrected.
+
+[1/19] P3: loading whole-session files
+  baseline source: P3: fallback baseline 0.000-10.020s before first trigger 5@10.020s
+  rPSD extracted
+
+[2/19] P4: loading whole-session files
+  baseline source: P4_baseline_ICA.set
+  rPSD extracted
+
+[3/19] P5: loading whole-session files
+  baseline source: P5_baseline_ICA.set
+  rPSD extracted
+
+[4/19] P6: loading whole-session files
+  baseline source: P6_baseline_ICA.set
+  rPSD extracted
+
+[5/19] P7: loading whole-session files
+  baseline source: P7_baseline_ICA.set
+  rPSD extracted
+
+[6/19] P9: loading whole-session files
+  baseline source: P9_baseline_ICA.set
+  rPSD extracted
+
+[7/19] P10: loading whole-session files
+  baseline source: P10_baseline_ICA_interpolated.set
+  rPSD extracted
+
+[8/19] P11: loading whole-session files
+  baseline source: P11: fallback baseline 0.053-18.853s after beginning trigger 1@0.053s before 2@18.853s
+  rPSD extracted
+
+[9/19] P12: loading whole-session files
+  baseline source: P12: fallback baseline 2.807-36.007s after beginning trigger 1@2.807s before 2@36.007s
+  rPSD extracted
+
+[10/19] P13: loading whole-session files
+  baseline source: P13_baseline_ICA.set
+  rPSD extracted
+
+[11/19] P14: loading whole-session files
+  baseline source: P14_baseline_ICA.set
+  rPSD extracted
+
+[12/19] P15: loading whole-session files
+  baseline source: P15_baseline_ICA_interpolated.set
+  rPSD extracted
+
+[13/19] P16: loading whole-session files
+  baseline source: P16_baseline_ICA.set
+  rPSD extracted
+
+[14/19] P17: loading whole-session files
+  baseline source: P17_baseline_ICA.set
+  rPSD extracted
+
+[15/19] P18: loading whole-session files
+  baseline source: P18_baseline_ICA.set
+  rPSD extracted
+
+[16/19] P20: loading whole-session files
+  baseline source: P20_baseline_ICA_interpolated.set
+  rPSD extracted
+
+[17/19] P21: loading whole-session files
+  baseline source: P21_baseline_ICA.set
+  rPSD extracted
+
+[18/19] P22: loading whole-session files
+  baseline source: P22_baseline_ICA.set
+  rPSD extracted
+
+[19/19] P23: loading whole-session files
+  baseline source: P23_baseline_ICA_interpolated.set
+  rPSD extracted
+
+rPSD Kruskal-Wallis tests:
+ band           test     H         p    q_fdr
+Delta Kruskal-Wallis 5.748   0.05648   0.1412
+Theta Kruskal-Wallis 0.154    0.9259   0.9259
+Alpha Kruskal-Wallis 14.67 0.0006508 0.003254
+ Beta Kruskal-Wallis 1.638    0.4408   0.7347
+Gamma Kruskal-Wallis 1.048    0.5921   0.7402
+
+DONE. Outputs saved to: /Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/Whole Session/wholesession_rpsd_stats

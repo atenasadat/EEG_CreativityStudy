@@ -1,0 +1,12 @@
+[
+  {
+    "source": "/Users/athenasaghi/VSProjects/EEG_CreativityStudy/Data/P11_treatmetn_B3_postcleaning6.set",
+    "sha256": "fced4062ed27f12a851755de48f78dcef1c05f002d5563ee62a9e98ab7178400",
+    "bytes": 459024
+  },
+  {
+    "source": "/Users/athenasaghi/VSProjects/EEG_CreativityStudy/Data/P11_treatmetn_B3_postcleaning6.fdt",
+    "sha256": "12df0d872938641af4d0653f74d3558f21b345a18bf4f8b16cbb18b3d589f16f",
+    "bytes": 2098624
+  }
+]

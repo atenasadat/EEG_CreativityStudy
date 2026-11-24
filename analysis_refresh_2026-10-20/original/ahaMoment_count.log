@@ -1,0 +1,140 @@
+✗ Trigger '100' not in P11_treatment_B3_postcleaning1.set. Available: ['1', '16', '2', '4', '6', 'boundary']
+✗ Trigger '100' not in P12_control_A3_postcleaning1.set. Available: ['1', '2', '3', '4', '6', 'boundary']
+✗ Trigger '100' not in P12_control_B1_postcleaning1.set. Available: ['1', '2', '3', '4', '6', 'boundary']
+✗ Trigger '100' not in P14_treatment_B1_postcleaning1.set. Available: ['1', '16', '2', '3', 'boundary']
+✗ Trigger '100' not in P21_control_A3_postcleaning1.set. Available: ['2', '4', '6', 'boundary']
+✗ Trigger '100' not in P21_treatment_A4_postcleaning1.set. Available: ['1', '16', '2', '3', '4', '6', 'boundary']
+✗ Trigger '100' not in P21_treatment_B2_postcleaning4.set. Available: ['16', '2', '3', '4', 'boundary']
+✗ Trigger '100' not in P22_treatment_A2_postcleaning1.set. Available: ['1', '16', '2', '3', '4', '6', 'boundary']
+✗ Trigger '100' not in P23_treatment_A2_postcleaning1.set. Available: ['1', '16', '2', '3', '4', 'boundary']
+✗ Trigger '100' not in P23_treatment_B4_postcleaning1.set. Available: ['1', '16', '2', '3', '4', '6', 'boundary']
+✗ Trigger '100' not in P3_control_A3_postcleaning4.set. Available: ['1', '2', '4', '5', '6', 'boundary']
+✗ Trigger '100' not in P3_control_B4_postcleaning4.set. Available: ['16', '2', '4', '6', 'boundary']
+✗ Trigger '100' not in P3_treatment_A4_postcleaning1.set. Available: ['16', '2', '3', '4', '6', 'boundary']
+✗ Trigger '100' not in P3_treatment_B3_postcleaning4.set. Available: ['16', '2', '3', '4', '5', '6', 'boundary']
+✗ Trigger '100' not in P7_treatment_A4_postcleaning1.set. Available: ['1', '2', '3', '4', '6', 'boundary']
+Found 33 control and 28 treatment files with trigger '100'.
+['P10_control_A3_postcleaning1.set', 'P10_control_B2_postcleaning1.set', 'P11_control_A2_postcleaning1.set', 'P11_control_B1_postcleaning1.set', 'P13_control_A2_postcleaning1.set', 'P13_control_B3_postcleaning1.set', 'P14_control_A4_postcleaning1.set', 'P14_control_B4_postcleaning1.set', 'P15_control_A2_postcleaning1.set', 'P15_control_B1_postcleaning1.set', 'P16_control_A2_postcleaning1.set', 'P16_control_B3_postcleaning1.set', 'P17_control_A2_postcleaning1.set', 'P17_control_A3_postcleaning1.set', 'P18_control_A3_postcleaning1.set', 'P18_control_B2_postcleaning1.set', 'P20_control_A2_postcleaning1.set', 'P20_control_B1_postcleaning1.set', 'P21_control_B1_postcleaning1.set', 'P22_control_A1_postcleaning1.set', 'P22_control_B4_postcleaning1.set', 'P23_control_A1_postcleaning1.set', 'P23_control_B3_postcleaning1.set', 'P4_control_A1_postcleaning4.set', 'P4_control_B4_postcleaning4.set', 'P5_control_A2_postcleaning4.set', 'P5_control_B3_postcleaning4.set', 'P6_control_A2_postcleaning1.set', 'P6_control_B1_postcleaning1.set', 'P7_control_A2_postcleaning1.set', 'P7_control_B4_postcleaning1.set', 'P9_control_A3_postcleaning1.set', 'P9_control_B3_postcleaning1.set']
+['P10_treatment_A2_postcleaning1.set', 'P10_treatment_B3_postcleaning1.set', 'P11_treatment_A3_postcleaning1.set', 'P12_treatment_A4_postcleaning1.set', 'P12_treatment_B3_postcleaning1.set', 'P13_treatment_A4_postcleaning1.set', 'P13_treatment_B1_postcleaning1.set', 'P14_treatment_A2_postcleaning1.set', 'P15_treatment_A4_postcleaning1.set', 'P15_treatment_B2_postcleaning1.set', 'P16_treatment_A4_postcleaning1.set', 'P16_treatment_B2_postcleaning1.set', 'P17_treatment_A1_postcleaning1.set', 'P17_treatment_B1_postcleaning1.set', 'P18_treatment_A2_postcleaning1.set', 'P18_treatment_B3_postcleaning1.set', 'P20_treatment_A4_postcleaning1.set', 'P20_treatment_B2_postcleaning1.set', 'P22_treatment_B3_postcleaning1.set', 'P4_treatment_A4_postcleaning4.set', 'P4_treatment_B3_postcleaning4.set', 'P5_treatment_A1_postcleaning4.set', 'P5_treatment_B4_postcleaning4.set', 'P6_treatment_A4_postcleaning1.set', 'P6_treatment_B3_postcleaning1.set', 'P7_treatment_B3_postcleaning1.set', 'P9_treatment_A4_postcleaning1.set', 'P9_treatment_B2_postcleaning1.set']
+
+ALL FILES READ
+Pid condition                               file  aha_count  has_trigger_100
+P10   control   P10_control_A3_postcleaning1.set          2             True
+P10   control   P10_control_B2_postcleaning1.set         10             True
+P10 treatment P10_treatment_A2_postcleaning1.set          5             True
+P10 treatment P10_treatment_B3_postcleaning1.set          5             True
+P11   control   P11_control_A2_postcleaning1.set          3             True
+P11   control   P11_control_B1_postcleaning1.set          3             True
+P11 treatment P11_treatment_A3_postcleaning1.set          1             True
+P11 treatment P11_treatment_B3_postcleaning1.set          0            False
+P12   control   P12_control_A3_postcleaning1.set          0            False
+P12   control   P12_control_B1_postcleaning1.set          0            False
+P12 treatment P12_treatment_A4_postcleaning1.set          1             True
+P12 treatment P12_treatment_B3_postcleaning1.set          1             True
+P13   control   P13_control_A2_postcleaning1.set          7             True
+P13   control   P13_control_B3_postcleaning1.set          4             True
+P13 treatment P13_treatment_A4_postcleaning1.set          5             True
+P13 treatment P13_treatment_B1_postcleaning1.set          2             True
+P14   control   P14_control_A4_postcleaning1.set          7             True
+P14   control   P14_control_B4_postcleaning1.set          3             True
+P14 treatment P14_treatment_A2_postcleaning1.set          2             True
+P14 treatment P14_treatment_B1_postcleaning1.set          0            False
+P15   control   P15_control_A2_postcleaning1.set          6             True
+P15   control   P15_control_B1_postcleaning1.set          4             True
+P15 treatment P15_treatment_A4_postcleaning1.set          2             True
+P15 treatment P15_treatment_B2_postcleaning1.set          4             True
+P16   control   P16_control_A2_postcleaning1.set          2             True
+P16   control   P16_control_B3_postcleaning1.set          1             True
+P16 treatment P16_treatment_A4_postcleaning1.set          1             True
+P16 treatment P16_treatment_B2_postcleaning1.set          3             True
+P17   control   P17_control_A2_postcleaning1.set          2             True
+P17   control   P17_control_A3_postcleaning1.set          3             True
+P17 treatment P17_treatment_A1_postcleaning1.set          1             True
+P17 treatment P17_treatment_B1_postcleaning1.set          1             True
+P18   control   P18_control_A3_postcleaning1.set          2             True
+P18   control   P18_control_B2_postcleaning1.set          4             True
+P18 treatment P18_treatment_A2_postcleaning1.set          4             True
+P18 treatment P18_treatment_B3_postcleaning1.set          3             True
+P20   control   P20_control_A2_postcleaning1.set          3             True
+P20   control   P20_control_B1_postcleaning1.set          3             True
+P20 treatment P20_treatment_A4_postcleaning1.set          4             True
+P20 treatment P20_treatment_B2_postcleaning1.set          2             True
+P21   control   P21_control_A3_postcleaning1.set          0            False
+P21   control   P21_control_B1_postcleaning1.set          2             True
+P21 treatment P21_treatment_A4_postcleaning1.set          0            False
+P21 treatment P21_treatment_B2_postcleaning4.set          0            False
+P22   control   P22_control_A1_postcleaning1.set          3             True
+P22   control   P22_control_B4_postcleaning1.set          2             True
+P22 treatment P22_treatment_A2_postcleaning1.set          0            False
+P22 treatment P22_treatment_B3_postcleaning1.set          2             True
+P23   control   P23_control_A1_postcleaning1.set          6             True
+P23   control   P23_control_B3_postcleaning1.set          2             True
+P23 treatment P23_treatment_A2_postcleaning1.set          0            False
+P23 treatment P23_treatment_B4_postcleaning1.set          0            False
+ P3   control    P3_control_A3_postcleaning4.set          0            False
+ P3   control    P3_control_B4_postcleaning4.set          0            False
+ P3 treatment  P3_treatment_A4_postcleaning1.set          0            False
+ P3 treatment  P3_treatment_B3_postcleaning4.set          0            False
+ P4   control    P4_control_A1_postcleaning4.set          6             True
+ P4   control    P4_control_B4_postcleaning4.set          7             True
+ P4 treatment  P4_treatment_A4_postcleaning4.set          5             True
+ P4 treatment  P4_treatment_B3_postcleaning4.set          8             True
+ P5   control    P5_control_A2_postcleaning4.set          4             True
+ P5   control    P5_control_B3_postcleaning4.set          3             True
+ P5 treatment  P5_treatment_A1_postcleaning4.set          2             True
+ P5 treatment  P5_treatment_B4_postcleaning4.set          2             True
+ P6   control    P6_control_A2_postcleaning1.set          5             True
+ P6   control    P6_control_B1_postcleaning1.set          2             True
+ P6 treatment  P6_treatment_A4_postcleaning1.set          2             True
+ P6 treatment  P6_treatment_B3_postcleaning1.set          1             True
+ P7   control    P7_control_A2_postcleaning1.set          5             True
+ P7   control    P7_control_B4_postcleaning1.set          4             True
+ P7 treatment  P7_treatment_A4_postcleaning1.set          0            False
+ P7 treatment  P7_treatment_B3_postcleaning1.set          2             True
+ P9   control    P9_control_A3_postcleaning1.set          3             True
+ P9   control    P9_control_B3_postcleaning1.set          3             True
+ P9 treatment  P9_treatment_A4_postcleaning1.set          2             True
+ P9 treatment  P9_treatment_B2_postcleaning1.set          2             True
+
+ALL-FILE SUMMARY
+  total files read=76
+  control files read=38
+  treatment files read=38
+  files with trigger 100=61
+  files without trigger 100=15
+
+FILE SUMMARY
+  control files with trigger 100=33
+  treatment files with trigger 100=28
+
+SUBJECTS WITH TRIGGER 100 IN BOTH CONDITIONS
+Pid  control  treatment  total  control_files  treatment_files
+ P4       13         13     26              2                2
+ P5        7          4     11              2                2
+ P6        7          3     10              2                2
+ P7        9          2     11              2                1
+ P9        6          4     10              2                2
+P10       12         10     22              2                2
+P11        6          1      7              2                1
+P13       11          7     18              2                2
+P14       10          2     12              2                1
+P15       10          6     16              2                2
+P16        3          4      7              2                2
+P17        5          2      7              2                2
+P18        6          7     13              2                2
+P20        6          6     12              2                2
+P22        5          2      7              2                1
+
+SUMMARY
+  subjects=15
+  control total=116, avg/subj=7.73, median/subj=7.0
+  treatment total=73, avg/subj=4.87, median/subj=4.0
+  combined total=189, avg/subj=12.60, median/subj=11.0
+  zero control aha: none
+  zero treatment aha: none
+  zero total aha: none
+
+WILCOXON SIGNED-RANK TEST
+  treatment > control: W=3.0000, p=0.9986
+  control > treatment: W=88.0000, p=0.0014
+  two-sided difference: W=3.0000, p=0.0029

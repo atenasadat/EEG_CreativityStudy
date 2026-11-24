@@ -1,0 +1,17 @@
+# File attribution for the two changed EEG results
+
+Each replacement was tested against the original dataset, and each original file was restored individually against the fully updated dataset. All 256 original/updated combinations of the eight files were evaluated for theta. All 16 combinations of the four treatment files were evaluated for posterior alpha; control-file baseline offsets cancel in its within-session AI-minus-No-AI contrast.
+
+The decomposed computations exactly reproduce the original and fully updated p-values from the earlier complete reruns. All analysis parameters, 500 posterior-alpha permutations, seed 42, and the existing FDR families were retained. These are sensitivity checks, not new confirmatory tests. They identify which file replacements change the analysis, not whether old or new cleaning is more accurate.
+
+**Parietal theta (0–4 s):** the strongest driver is `P20_control_B1_postcleaning5.set`. Updating just this file moves FDR p from .030151 to .097331. Restoring its original version while leaving all seven other files updated restores significance (FDR p=.035339, versus .120544 with all eight updated). `P11_control_A2_postcleaning5.set` and `P11_control_B1_postcleaning5.set` also independently remove significance when swapped into the original dataset (FDR p=.063883 and .055359). Thus P20 control B1 is the dominant driver, but the change is not attributable exclusively to one file.
+
+**Posterior alpha, early session cluster:** `P20_treatment_A4_postcleaning5.set` is the driver. Updating only it changes the original 35–45% bin-center cluster (30–50% window), FDR p=.039920, to a single-bin 35% cluster with FDR p=.211577. Restoring its original version with all other files updated restores the early cluster's significance (FDR p=.019960).
+
+**Posterior alpha, late session cluster:** both `P11_treatment_A3_postcleaning5.set` and `P11_treatment_B3_postcleaning5.set` independently remove significance. Updating A3 alone reduces the original 65–75% bin-center cluster to the 75% bin (FDR p=.237525); updating B3 alone reduces it to the 65% bin (FDR p=.349301). Updating both removes the late cluster entirely. With all files updated, restoring either P11 treatment file individually does not restore late significance. P20 treatment A4 also affects the across-cluster FDR correction: on its own it leaves the late cluster uncorrected p=.017964, but FDR p=.071856. The late result therefore has multiple interacting file contributions.
+
+Original-data p-values: theta raw .012451 / FDR .030151; posterior-alpha early and late cluster FDR .039920 each. Fully updated: theta FDR .120544; early posterior-alpha single-bin FDR .209581; no late cluster above the cluster-forming threshold. Cluster supports change, so the posterior-alpha entries are not fixed-window matched-cluster tests.
+
+The `file_effect_summary.csv` columns ending in `single` mean only that file is updated against the original dataset. Columns ending in `revert` mean only that file is restored to its original version against the updated dataset. For control files, the posterior-alpha values are unchanged because those contrasts use treatment sessions and the baseline offsets cancel. A blank late-cluster value means no cluster passes the cluster-forming threshold, not p=1.
+
+All replacement files are in the repository's `Data/` directory. Full results: `theta_all_256_combinations.csv`, `alpha_all_16_treatment_combinations.csv`, and individual `alpha_clusters_*.csv`. `validation.json` records exact reproduction of both endpoint reruns.

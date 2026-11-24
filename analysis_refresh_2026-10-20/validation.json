@@ -1,0 +1,63 @@
+{
+  "changed_erp_subjects": [
+    "P11",
+    "P20"
+  ],
+  "unchanged_subject_arrays_identical": true,
+  "original_erp_shape": [
+    15,
+    301,
+    21
+  ],
+  "updated_erp_shape": [
+    15,
+    301,
+    21
+  ],
+  "completed_runs": 30,
+  "all_run_statuses_complete": true,
+  "all_comparison_tables_present": true,
+  "updated_signal_files": [
+    {
+      "file": "Data/P20_control_B1_postcleaning5.fdt",
+      "bytes": 13666212,
+      "sha256": "33b62abc9d567c5333fb42ba2f33694a9c6203ed19caa3dc2db4de9a98baa4e5"
+    },
+    {
+      "file": "Data/P11_control_B1_postcleaning5.fdt",
+      "bytes": 17105844,
+      "sha256": "070248cec1a347cbe0f2c8909a96dba1cd3629d977fef73fe47adbe0dc7f9b42"
+    },
+    {
+      "file": "Data/P11_treatment_A3_postcleaning5.fdt",
+      "bytes": 4405808,
+      "sha256": "7e1c4694894ca118e3070ca8363fe52edfc809713b330cd8fa36399ccfcfe3ea"
+    },
+    {
+      "file": "Data/P11_treatment_B3_postcleaning5.fdt",
+      "bytes": 5921080,
+      "sha256": "f48c2437990fb62e894084c2c832102f4bcfe029628770c237811686b9c6f447"
+    },
+    {
+      "file": "Data/P20_treatment_B2_postcleaning5.fdt",
+      "bytes": 7172424,
+      "sha256": "7faf8af9bb4bb26c71bf0d4dc59f68e08c86f9a8ed3e377f5dde02a1dadc9d88"
+    },
+    {
+      "file": "Data/P11_control_A2_postcleaning5.fdt",
+      "bytes": 11173428,
+      "sha256": "d435caa1f02fa0a03a8223cf88d8b10df36192176b368d3f9c89a924b1c92f12"
+    },
+    {
+      "file": "Data/P20_control_A2_postcleaning5.fdt",
+      "bytes": 8159360,
+      "sha256": "fd49df0c374b12a57f3e021fe7e3ca5b7efd735fd473bef884402544262a74d8"
+    },
+    {
+      "file": "Data/P20_treatment_A4_postcleaning5.fdt",
+      "bytes": 19198872,
+      "sha256": "2e1a5fd73751cca804ba7bff4e12f1ddaf9fb0fb26c1c509270e98dc03e50819"
+    }
+  ],
+  "comparison_tables": 30
+}

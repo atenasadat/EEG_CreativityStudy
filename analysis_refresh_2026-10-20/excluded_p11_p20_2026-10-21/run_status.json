@@ -1,0 +1,17 @@
+{
+  "erp_tfr_tf_cluster_pre_event": 0,
+  "wallas": 0,
+  "erp_cluster": 0,
+  "erp_condition_comparison": 0,
+  "erp_behavior_correlations": 0,
+  "ahaMoment_count": 0,
+  "relative_psd_analysis": 0,
+  "wholesession_psd": 0,
+  "wholesession_rpsd": 0,
+  "wholesession_connectivity": 0,
+  "wholesession_ddtf": 0,
+  "mapping": 0,
+  "legacy_spectral": 0,
+  "legacy_connectivity": 0,
+  "tfr_paper": 0
+}

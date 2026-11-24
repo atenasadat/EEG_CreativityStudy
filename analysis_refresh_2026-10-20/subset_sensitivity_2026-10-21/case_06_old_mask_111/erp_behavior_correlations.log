@@ -1,0 +1,147 @@
+-> P4: control=13 treatment=13 aha epochs
+-> P5: control=7 treatment=4 aha epochs
+-> P6: control=7 treatment=3 aha epochs
+-> P7: control=9 treatment=2 aha epochs
+-> P9: control=6 treatment=4 aha epochs
+-> P10: control=12 treatment=10 aha epochs
+-> P11: control=6 treatment=1 aha epochs
+-> P13: control=11 treatment=7 aha epochs
+-> P14: control=10 treatment=2 aha epochs
+-> P15: control=10 treatment=6 aha epochs
+-> P16: control=3 treatment=4 aha epochs
+-> P17: control=5 treatment=2 aha epochs
+-> P18: control=6 treatment=7 aha epochs
+-> P20: control=6 treatment=6 aha epochs
+-> P22: control=5 treatment=2 aha epochs
+
+FILES USED IN ERP-BEHAVIOR CORRELATION ANALYSIS
+
+P4
+  control:
+    P4_control_A1_postcleaning4.set
+    P4_control_B4_postcleaning4.set
+  treatment:
+    P4_treatment_A4_postcleaning4.set
+    P4_treatment_B3_postcleaning4.set
+
+P5
+  control:
+    P5_control_A2_postcleaning4.set
+    P5_control_B3_postcleaning4.set
+  treatment:
+    P5_treatment_A1_postcleaning4.set
+    P5_treatment_B4_postcleaning4.set
+
+P6
+  control:
+    P6_control_A2_postcleaning1.set
+    P6_control_B1_postcleaning1.set
+  treatment:
+    P6_treatment_A4_postcleaning1.set
+    P6_treatment_B3_postcleaning1.set
+
+P7
+  control:
+    P7_control_A2_postcleaning1.set
+    P7_control_B4_postcleaning1.set
+  treatment:
+    P7_treatment_B3_postcleaning1.set
+
+P9
+  control:
+    P9_control_A3_postcleaning1.set
+    P9_control_B3_postcleaning1.set
+  treatment:
+    P9_treatment_A4_postcleaning1.set
+    P9_treatment_B2_postcleaning1.set
+
+P10
+  control:
+    P10_control_A3_postcleaning1.set
+    P10_control_B2_postcleaning1.set
+  treatment:
+    P10_treatment_A2_postcleaning1.set
+    P10_treatment_B3_postcleaning1.set
+
+P11
+  control:
+    P11_control_A2_postcleaning1.set
+    P11_control_B1_postcleaning1.set
+  treatment:
+    P11_treatment_A3_postcleaning1.set
+
+P13
+  control:
+    P13_control_A2_postcleaning1.set
+    P13_control_B3_postcleaning1.set
+  treatment:
+    P13_treatment_A4_postcleaning1.set
+    P13_treatment_B1_postcleaning1.set
+
+P14
+  control:
+    P14_control_A4_postcleaning1.set
+    P14_control_B4_postcleaning1.set
+  treatment:
+    P14_treatment_A2_postcleaning1.set
+
+P15
+  control:
+    P15_control_A2_postcleaning1.set
+    P15_control_B1_postcleaning1.set
+  treatment:
+    P15_treatment_A4_postcleaning1.set
+    P15_treatment_B2_postcleaning1.set
+
+P16
+  control:
+    P16_control_A2_postcleaning1.set
+    P16_control_B3_postcleaning1.set
+  treatment:
+    P16_treatment_A4_postcleaning1.set
+    P16_treatment_B2_postcleaning1.set
+
+P17
+  control:
+    P17_control_A2_postcleaning1.set
+    P17_control_A3_postcleaning1.set
+  treatment:
+    P17_treatment_A1_postcleaning1.set
+    P17_treatment_B1_postcleaning1.set
+
+P18
+  control:
+    P18_control_A3_postcleaning1.set
+    P18_control_B2_postcleaning1.set
+  treatment:
+    P18_treatment_A2_postcleaning1.set
+    P18_treatment_B3_postcleaning1.set
+
+P20
+  control:
+    P20_control_A2_postcleaning5.set
+    P20_control_B1_postcleaning1.set
+  treatment:
+    P20_treatment_A4_postcleaning1.set
+    P20_treatment_B2_postcleaning5.set
+
+P22
+  control:
+    P22_control_A1_postcleaning1.set
+    P22_control_B4_postcleaning1.set
+  treatment:
+    P22_treatment_B3_postcleaning1.set
+
+DATA SUMMARY
+  subjects=15
+  aha samples total=189
+  control samples=116
+  treatment samples=73
+
+DAT SCORE x TOTAL AHA MOMENTS
+  DAT_Score vs total aha moments: tau=-0.4582, p=0.0209, p_fdr=0.0209, rho=-0.6053, rho_p=0.0168, rho_p_fdr=0.0168, 
+
+CREATIVITY SCORES x ALL CONDITION MARKER LLM EEG SHIFTS
+  DAT_Score vs Preparatory frontal-temporal activity, aha-locked proxy LLM shift (treatment - control): tau=+0.3905, p=0.0463, p_fdr=0.0926, rho=+0.5643, rho_p=0.0284, rho_p_fdr=0.0569, 
+
+Saved brain-behavior scatter plot: /Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/subset_sensitivity_2026-10-21/case_06_old_mask_111/ERP/behavior_correlation_stats/brain_behavior_kendall_scatter.png

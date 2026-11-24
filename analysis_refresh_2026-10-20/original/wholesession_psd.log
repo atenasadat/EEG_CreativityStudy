@@ -1,0 +1,90 @@
+
+WHOLE-SESSION PSD
+Matched subjects/files: N=19
+Baseline correction first: baseline-file channel mean is subtracted from task EEG.
+
+[1/19] P3: loading whole-session files
+  baseline source: P3: fallback baseline 0.000-10.020s before first trigger 5@10.020s
+  PSD extracted
+
+[2/19] P4: loading whole-session files
+  baseline source: P4_baseline_ICA.set
+  PSD extracted
+
+[3/19] P5: loading whole-session files
+  baseline source: P5_baseline_ICA.set
+  PSD extracted
+
+[4/19] P6: loading whole-session files
+  baseline source: P6_baseline_ICA.set
+  PSD extracted
+
+[5/19] P7: loading whole-session files
+  baseline source: P7_baseline_ICA.set
+  PSD extracted
+
+[6/19] P9: loading whole-session files
+  baseline source: P9_baseline_ICA.set
+  PSD extracted
+
+[7/19] P10: loading whole-session files
+  baseline source: P10_baseline_ICA_interpolated.set
+  PSD extracted
+
+[8/19] P11: loading whole-session files
+  baseline source: P11: fallback baseline 0.053-18.853s after beginning trigger 1@0.053s before 2@18.853s
+  PSD extracted
+
+[9/19] P12: loading whole-session files
+  baseline source: P12: fallback baseline 2.807-36.007s after beginning trigger 1@2.807s before 2@36.007s
+  PSD extracted
+
+[10/19] P13: loading whole-session files
+  baseline source: P13_baseline_ICA.set
+  PSD extracted
+
+[11/19] P14: loading whole-session files
+  baseline source: P14_baseline_ICA.set
+  PSD extracted
+
+[12/19] P15: loading whole-session files
+  baseline source: P15_baseline_ICA_interpolated.set
+  PSD extracted
+
+[13/19] P16: loading whole-session files
+  baseline source: P16_baseline_ICA.set
+  PSD extracted
+
+[14/19] P17: loading whole-session files
+  baseline source: P17_baseline_ICA.set
+  PSD extracted
+
+[15/19] P18: loading whole-session files
+  baseline source: P18_baseline_ICA.set
+  PSD extracted
+
+[16/19] P20: loading whole-session files
+  baseline source: P20_baseline_ICA_interpolated.set
+  PSD extracted
+
+[17/19] P21: loading whole-session files
+  baseline source: P21_baseline_ICA.set
+  PSD extracted
+
+[18/19] P22: loading whole-session files
+  baseline source: P22_baseline_ICA.set
+  PSD extracted
+
+[19/19] P23: loading whole-session files
+  baseline source: P23_baseline_ICA_interpolated.set
+  PSD extracted
+
+PSD band condition tests:
+ band  n  mean_unassisted_db  mean_llm_assisted_db  mean_diff_db       W      p  q_fdr
+Delta 19             -0.2733               -1.3638       -1.0905 61.0000 0.1819 0.2935
+Theta 19             -0.3142               -1.0873       -0.7731 65.0000 0.2413 0.2935
+Alpha 19             -2.0505               -2.8033       -0.7528 54.0000 0.1042 0.2935
+ Beta 19             -0.3918               -0.9333       -0.5415 62.0000 0.1956 0.2935
+Gamma 19              0.4323               -0.1378       -0.5702 68.0000 0.2935 0.2935
+
+DONE. Outputs saved to: /Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/Whole Session/wholesession_psd_stats

@@ -1,0 +1,56 @@
+{
+  "all_256_necessary_claim_screens_complete": true,
+  "n_claims": 18,
+  "minimum_old_replacements": 6,
+  "minimum_count_proved": true,
+  "fresh_winner_tests_match_cached_screens": true,
+  "all_15_winner_analysis_entry_points_complete": true,
+  "n_participants": 19,
+  "n_sessions": 76,
+  "n_paired_erp_participants": 15,
+  "alpha_omnibus_parent_fdr": 0.0010700859700971,
+  "original_and_new_input_hashes_validated": true,
+  "manuscript_unchanged": true,
+  "behavior_invariance": [
+    {
+      "session": "P11_control_A2",
+      "aha_count": 3,
+      "original_duration_seconds": 746.0
+    },
+    {
+      "session": "P11_control_B1",
+      "aha_count": 3,
+      "original_duration_seconds": 1084.0
+    },
+    {
+      "session": "P11_treatment_A3",
+      "aha_count": 1,
+      "original_duration_seconds": 306.0
+    },
+    {
+      "session": "P11_treatment_B3",
+      "aha_count": 0,
+      "original_duration_seconds": 724.0
+    },
+    {
+      "session": "P20_control_A2",
+      "aha_count": 3,
+      "original_duration_seconds": 500.0
+    },
+    {
+      "session": "P20_control_B1",
+      "aha_count": 3,
+      "original_duration_seconds": 690.0
+    },
+    {
+      "session": "P20_treatment_A4",
+      "aha_count": 4,
+      "original_duration_seconds": 988.0
+    },
+    {
+      "session": "P20_treatment_B2",
+      "aha_count": 2,
+      "original_duration_seconds": 560.0
+    }
+  ]
+}

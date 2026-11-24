@@ -1,0 +1,15 @@
+{
+  "fresh_raw_computation": true,
+  "n_subjects": 15,
+  "original_result_exactly_reproduced": true,
+  "excluded_result_exactly_reproduced_from_same_arrays": true,
+  "baseline_window": [
+    -2.5,
+    -2.0
+  ],
+  "epoch_window": [
+    -2.5,
+    5
+  ],
+  "n_fdr_tests": 4
+}

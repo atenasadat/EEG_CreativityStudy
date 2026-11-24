@@ -1,0 +1,17 @@
+{
+  "excluded": [
+    "P11",
+    "P20"
+  ],
+  "n_participants": 17,
+  "n_paired_erp_participants": 13,
+  "n_sessions": 68,
+  "completed_analysis_runs": 15,
+  "validated_participant_columns": 67,
+  "retained_erp_arrays_identical": true,
+  "erp_array_shape": [
+    13,
+    301,
+    21
+  ]
+}

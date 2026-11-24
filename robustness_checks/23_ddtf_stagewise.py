@@ -18,16 +18,18 @@ Segment label (--segments):
             segments. Illumination is not used (as in the paper).
   quarter : session quarter (1-4) by the window's position in the cleaned recording. Stand-in for the four coded
             stages when the coding sheet is not available.
-Statistics per pathway (12 = 6 directed pathways x theta/alpha), on participant x condition x segment means:
+Bands: theta 4-8, alpha 8-13 (from wholesession_ddtf.DDTF_BANDS) plus beta 13-30 Hz added here (DDTF_BANDS below).
+Statistics per pathway (18 = 6 directed pathways x theta/alpha/beta), on participant x condition x segment means:
   paper model : LME, participant random intercept, ML; dDTF ~ condition * segment vs dDTF ~ segment; LRT chi2(4)
   strict model: same with a participant random slope for condition in both models
   paired      : participant means over segments, exact paired Wilcoxon
-  BH-FDR across the 12 pathways for each.
+  BH-FDR across all pathways for each.
 Usage: python 23_ddtf_stagewise.py --roi mean|pca --segments quarter|wallas [--coding CSV] [--order 5] --out DIR
        python 23_ddtf_stagewise.py --check-clock --out DIR     (tests the clock mapping on aha_events.json)
        python 23_ddtf_stagewise.py --aic --out DIR             (model order by AIC, 1000 random windows)
 """
 import argparse
+import ast
 import json
 import os
 import re
@@ -51,6 +53,8 @@ STAGES = ['Preparation', 'Idea generation', 'Implementation', 'Verification']
 # Readme section 11: file task label -> coding-sheet task label
 TASK_FIX = {('P12', 'control', 'B1'): 'B2', ('P23', 'control', 'B3'): 'B2', ('P17', 'control', 'A2'): 'B2'}
 FS_NEW = float(os.environ.get('FS_NEW', '100'))   # v7 used 128
+# theta/alpha from wholesession_ddtf (unchanged) plus beta; below the 50 Hz Nyquist at FS_NEW = 100
+DDTF_BANDS = {**W.DDTF_BANDS, 'Beta': (13.0, 30.0)}
 
 
 def parse_file(fname):
@@ -136,17 +140,43 @@ def roi_signals(raw, ch_names, mode, weights):
     return np.asarray(rows), names
 
 
+STAGE_PRIORITY = ['Idea generation', 'Implementation', 'Verification', 'Preparation']   # as wallas_mapping.ipynb
+
+
+def stage_labels(values):
+    """Stage per coding row of one session, in time order. Plain labels ('Implementation') are kept as is.
+    List labels ("['Idea generation', 'Illumination']", the format of Data/creativitycodings.csv) follow
+    resolve_steps in wallas_mapping.ipynb: drop Illumination, keep one stage by STAGE_PRIORITY; an
+    Illumination-only row takes the previous row's stage; '[]' -> '' (uncoded, not used)."""
+    out, last = [], None
+    for v in values:
+        s = str(v).strip()
+        if not s.startswith('['):
+            out.append(s)
+            continue
+        steps = ast.literal_eval(s)
+        kept = [x for x in steps if x != 'Illumination']
+        step = min(kept, key=STAGE_PRIORITY.index) if kept else (last if 'Illumination' in steps else None)
+        last = step if kept else last
+        out.append(step or '')
+    return out
+
+
 def load_coding(path):
     c = pd.read_csv(path)
-    c = c[c['Wallas Step'].notna()].copy()
+    c = c[c['Wallas Step'].notna() & c['Timestamp'].notna()].copy()
     c['t0'] = c['Timestamp'].map(hms)
     c['cond'] = c['condition'].map({'C': 'control', 'T': 'treatment'})
     c = c.sort_values(['Pid', 'name', 'cond', 't0'])
     out = {}
     for (pid, task, cond), g in c.groupby(['Pid', 'name', 'cond']):
+        g = g.assign(stage=stage_labels(g['Wallas Step'].values))
+        g = g[g.stage != '']   # uncoded rows drop out (like NaN rows above): the previous stage runs to the next coded row
+        if g.empty:
+            continue
         t0 = g.t0.values
         t1 = np.r_[t0[1:], t0[-1] + g.duration_seconds.values[-1] if 'duration_seconds' in g else t0[-1] + 60]
-        out[(pid, cond, task)] = list(zip(t0, t1, g['Wallas Step'].str.strip().values))
+        out[(pid, cond, task)] = list(zip(t0, t1, g.stage.values))
     return out
 
 
@@ -156,7 +186,7 @@ def run(args):
     coding = load_coding(args.coding) if args.segments == 'wallas' else None
     pids, c_groups, t_groups = W.get_condition_file_groups(W.BASE_PATH)
     freqs = np.arange(1.0, 50.0 + 0.5, 0.5)
-    bands = {b: (freqs >= lo) & (freqs < hi) for b, (lo, hi) in W.DDTF_BANDS.items()}
+    bands = {b: (freqs >= lo) & (freqs < hi) for b, (lo, hi) in DDTF_BANDS.items()}
     rows, wrows, clock_rows = [], {}, []
     for pid in pids:
         first = W.read_eeg_file(c_groups[pid][0], base_path=W.BASE_PATH, preload=True, channels=W.STANDARD_CHANNELS)
@@ -207,7 +237,8 @@ def run(args):
                     rows.append(dict(pid=pid, cond=cond, task=task, seg=seg, stable=False))
                     continue
                 r = dict(pid=pid, cond=cond, task=task, seg=seg, stable=True)
-                for b in W.DDTF_BANDS:
+                for b in DDTF_BANDS:
+
                     for si, src in enumerate(names):
                         for ti, tgt in enumerate(names):
                             if si != ti:

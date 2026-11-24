@@ -1,0 +1,27 @@
+{
+  "n_sessions": 76,
+  "n_participants": 19,
+  "n_paired_erp_participants": 15,
+  "completed_analysis_runs": 15,
+  "all_run_statuses_complete": true,
+  "source_and_signal_hashes_unchanged": true,
+  "all_comparison_tables_present": true,
+  "changed_erp_subjects": [
+    "P11",
+    "P13",
+    "P20",
+    "P6"
+  ],
+  "unchanged_subject_arrays_identical": true,
+  "corrected_header_references": [
+    "P11_treatment_A3",
+    "P4_control_B4",
+    "P5_treatment_B4",
+    "P9_treatment_A4"
+  ],
+  "erp_array_shape": [
+    15,
+    301,
+    21
+  ]
+}

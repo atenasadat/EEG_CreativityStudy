@@ -1,0 +1,32 @@
+matched_subjects=15
+processing_subject=1/15 pid=P4
+processing_subject=2/15 pid=P5
+processing_subject=3/15 pid=P6
+processing_subject=4/15 pid=P7
+processing_subject=5/15 pid=P9
+processing_subject=6/15 pid=P10
+processing_subject=7/15 pid=P11
+skipping_subject=P11 reason=missing_baseline_file
+processing_subject=8/15 pid=P13
+processing_subject=9/15 pid=P14
+processing_subject=10/15 pid=P15
+processing_subject=11/15 pid=P16
+processing_subject=12/15 pid=P17
+processing_subject=13/15 pid=P18
+processing_subject=14/15 pid=P20
+processing_subject=15/15 pid=P22
+saved_figure=/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/subset_sensitivity_2026-10-21/case_06_old_mask_095/ERP/relative_psd_outputs/relative_psd_bands_topomap_violin.png
+included_subjects=14
+epoch_counts: baseline_mean=5.21, unassisted_mean=7.86, llm_assisted_mean=5.14
+skipped_missing_baseline=P11
+saved_stats=/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/subset_sensitivity_2026-10-21/case_06_old_mask_095/ERP/relative_psd_outputs/relative_psd_band_stats.csv
+
+Significant post-hoc Wilcoxon tests after significant Kruskal-Wallis omnibus:
+ measure  band               comparison  statistic  p_uncorrected    p_fdr
+raw_rPSD Alpha   Baseline vs Unassisted        9.0       0.004028 0.030212
+raw_rPSD Alpha Baseline vs LLM-assisted        0.0       0.000122 0.001831
+
+Shapiro-Wilk normality failures, FDR-corrected:
+ band comparison  statistic  p_uncorrected    p_fdr
+Alpha Unassisted   0.678681       0.000224 0.003362
+Gamma   Baseline   0.808667       0.006401 0.048005
