@@ -1,0 +1,16 @@
+{
+  "completed_tests": [
+    "event_TFR_four_band_windows",
+    "Wallas_temporal_clusters",
+    "posterior_alpha_stage_followups",
+    "Implementation_subwindow_clusters"
+  ],
+  "unchanged_other_session_inputs": 75,
+  "session_count": 76,
+  "theta_statistics_identical": true,
+  "source_filename": "P11_treatmetn_B3_postcleaning6.set",
+  "analysis_alias": "P11_treatment_B3_postcleaning6.set",
+  "retained_seconds": 79.49333333333334,
+  "aha_markers": 0,
+  "original_clock_duration_seconds": 724.0
+}

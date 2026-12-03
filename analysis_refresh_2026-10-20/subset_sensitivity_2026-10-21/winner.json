@@ -1,0 +1,19 @@
+{
+  "mask": 111,
+  "n_old": 6,
+  "n_new": 2,
+  "old_files": [
+    "P11_control_A2",
+    "P11_control_B1",
+    "P11_treatment_A3",
+    "P11_treatment_B3",
+    "P20_control_B1",
+    "P20_treatment_A4"
+  ],
+  "new_files": [
+    "P20_control_A2",
+    "P20_treatment_B2"
+  ],
+  "stage": "/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/subset_sensitivity_2026-10-21/case_06_old_mask_111",
+  "interpretation": "Exploratory, selected after testing alternative preprocessing inputs; not confirmatory evidence."
+}

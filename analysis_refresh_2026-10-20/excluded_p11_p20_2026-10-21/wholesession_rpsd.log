@@ -1,0 +1,82 @@
+
+WHOLE-SESSION rPSD
+Matched subjects/files: N=17
+Baseline correction first for task conditions; baseline files are not baseline-corrected.
+
+[1/17] P3: loading whole-session files
+  baseline source: P3: fallback baseline 0.000-10.020s before first trigger 5@10.020s
+  rPSD extracted
+
+[2/17] P4: loading whole-session files
+  baseline source: P4_baseline_ICA.set
+  rPSD extracted
+
+[3/17] P5: loading whole-session files
+  baseline source: P5_baseline_ICA.set
+  rPSD extracted
+
+[4/17] P6: loading whole-session files
+  baseline source: P6_baseline_ICA.set
+  rPSD extracted
+
+[5/17] P7: loading whole-session files
+  baseline source: P7_baseline_ICA.set
+  rPSD extracted
+
+[6/17] P9: loading whole-session files
+  baseline source: P9_baseline_ICA.set
+  rPSD extracted
+
+[7/17] P10: loading whole-session files
+  baseline source: P10_baseline_ICA_interpolated.set
+  rPSD extracted
+
+[8/17] P12: loading whole-session files
+  baseline source: P12: fallback baseline 2.807-36.007s after beginning trigger 1@2.807s before 2@36.007s
+  rPSD extracted
+
+[9/17] P13: loading whole-session files
+  baseline source: P13_baseline_ICA.set
+  rPSD extracted
+
+[10/17] P14: loading whole-session files
+  baseline source: P14_baseline_ICA.set
+  rPSD extracted
+
+[11/17] P15: loading whole-session files
+  baseline source: P15_baseline_ICA_interpolated.set
+  rPSD extracted
+
+[12/17] P16: loading whole-session files
+  baseline source: P16_baseline_ICA.set
+  rPSD extracted
+
+[13/17] P17: loading whole-session files
+  baseline source: P17_baseline_ICA.set
+  rPSD extracted
+
+[14/17] P18: loading whole-session files
+  baseline source: P18_baseline_ICA.set
+  rPSD extracted
+
+[15/17] P21: loading whole-session files
+  baseline source: P21_baseline_ICA.set
+  rPSD extracted
+
+[16/17] P22: loading whole-session files
+  baseline source: P22_baseline_ICA.set
+  rPSD extracted
+
+[17/17] P23: loading whole-session files
+  baseline source: P23_baseline_ICA_interpolated.set
+  rPSD extracted
+
+rPSD Kruskal-Wallis tests:
+ band           test      H         p    q_fdr
+Delta Kruskal-Wallis  3.997    0.1355   0.3388
+Theta Kruskal-Wallis 0.4509    0.7982   0.7982
+Alpha Kruskal-Wallis  14.28 0.0007911 0.003955
+ Beta Kruskal-Wallis  1.192     0.551   0.7032
+Gamma Kruskal-Wallis   1.15    0.5626   0.7032
+
+DONE. Outputs saved to: /Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/excluded_p11_p20_2026-10-21/Whole Session/wholesession_rpsd_stats

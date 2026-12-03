@@ -1,0 +1,101 @@
+
+WHOLE-SESSION dDTF
+Matched subjects: N=19
+Time included: all full clean 4-sec windows, including uncoded Wallas time.
+
+[1/19] P3
+  baseline source: P3: fallback baseline 0.000-10.020s before first trigger 5@10.020s
+  windows: control=510 treatment=356
+
+[2/19] P4
+  baseline source: P4_baseline_ICA.set
+  windows: control=467 treatment=753
+
+[3/19] P5
+  baseline source: P5_baseline_ICA.set
+  windows: control=514 treatment=289
+
+[4/19] P6
+  baseline source: P6_baseline_ICA.set
+  windows: control=600 treatment=646
+
+[5/19] P7
+  baseline source: P7_baseline_ICA.set
+  windows: control=371 treatment=589
+
+[6/19] P9
+  baseline source: P9_baseline_ICA.set
+  windows: control=490 treatment=418
+
+[7/19] P10
+  baseline source: P10_baseline_ICA_interpolated.set
+  windows: control=570 treatment=446
+
+[8/19] P11
+  baseline source: P11: fallback baseline 0.053-18.853s after beginning trigger 1@0.053s before 2@18.853s
+  windows: control=322 treatment=202
+
+[9/19] P12
+  baseline source: P12: fallback baseline 2.807-36.007s after beginning trigger 1@2.807s before 2@36.007s
+  windows: control=673 treatment=325
+
+[10/19] P13
+  baseline source: P13_baseline_ICA.set
+  windows: control=457 treatment=265
+
+[11/19] P14
+  baseline source: P14_baseline_ICA.set
+  windows: control=355 treatment=180
+
+[12/19] P15
+  baseline source: P15_baseline_ICA_interpolated.set
+  windows: control=504 treatment=409
+
+[13/19] P16
+  baseline source: P16_baseline_ICA.set
+  windows: control=297 treatment=520
+
+[14/19] P17
+  baseline source: P17_baseline_ICA.set
+  windows: control=409 treatment=210
+
+[15/19] P18
+  baseline source: P18_baseline_ICA.set
+  windows: control=515 treatment=617
+
+[16/19] P20
+  baseline source: P20_baseline_ICA_interpolated.set
+  windows: control=208 treatment=257
+
+[17/19] P21
+  baseline source: P21_baseline_ICA.set
+  windows: control=529 treatment=139
+
+[18/19] P22
+  baseline source: P22_baseline_ICA.set
+  windows: control=296 treatment=375
+
+[19/19] P23
+  baseline source: P23_baseline_ICA_interpolated.set
+  windows: control=826 treatment=317
+
+Coverage:
+  included: 64904.0 / 68826.4 sec (94.30%)
+  excluded leftover/boundary: 3922.4 sec (5.70%)
+
+Smallest p-values:
+ band           direction  mean_unassisted  mean_llm_assisted  mean_diff        p  q_fdr_within_band  q_fdr_all
+Theta Parietal->Occipital         0.228629           0.166195 -0.0624332 0.072834           0.289375    0.34725
+Alpha Occipital->Parietal         0.164828           0.120566 -0.0442615 0.123188           0.363731    0.34725
+Theta Occipital->Parietal         0.169329           0.127322 -0.0420079 0.133621           0.289375    0.34725
+Theta  Occipital->Frontal         0.152156           0.123142 -0.0290137 0.144688           0.289375    0.34725
+Alpha Parietal->Occipital         0.216715           0.152841 -0.0638734 0.144688           0.363731    0.34725
+Alpha  Occipital->Frontal          0.15981           0.126244 -0.0335664 0.181866           0.363731   0.363731
+Theta   Frontal->Parietal         0.204338           0.228202  0.0238634 0.489967           0.734951   0.839944
+Alpha   Frontal->Parietal         0.191806           0.208153  0.0163465 0.594887            0.89233   0.867666
+Theta   Parietal->Frontal         0.178049           0.158705 -0.0193441 0.650749           0.738091   0.867666
+Theta  Frontal->Occipital         0.222069            0.22769  0.0056208 0.738091           0.738091    0.87082
+Alpha   Parietal->Frontal         0.194156           0.180308  -0.013848 0.798252           0.957903    0.87082
+Alpha  Frontal->Occipital         0.198194           0.201601 0.00340715 0.984322           0.984322   0.984322
+
+DONE. Outputs saved to: /Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/subset_sensitivity_2026-10-21/case_06_old_mask_111/Whole Session/wholesession_ddtf_stats

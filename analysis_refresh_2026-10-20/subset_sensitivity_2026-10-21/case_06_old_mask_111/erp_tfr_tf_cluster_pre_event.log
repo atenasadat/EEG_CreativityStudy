@@ -1,0 +1,46 @@
+TFR ROI test
+baseline=-2.5 to -2.0 s
+search=0.0 to 4.0 s
+matched_subjects=15
+processing_subject=1/15 pid=P4
+included_subjects=1
+processing_subject=2/15 pid=P5
+included_subjects=2
+processing_subject=3/15 pid=P6
+included_subjects=3
+processing_subject=4/15 pid=P7
+included_subjects=4
+processing_subject=5/15 pid=P9
+included_subjects=5
+processing_subject=6/15 pid=P10
+included_subjects=6
+processing_subject=7/15 pid=P11
+included_subjects=7
+processing_subject=8/15 pid=P13
+included_subjects=8
+processing_subject=9/15 pid=P14
+included_subjects=9
+processing_subject=10/15 pid=P15
+included_subjects=10
+processing_subject=11/15 pid=P16
+included_subjects=11
+processing_subject=12/15 pid=P17
+included_subjects=12
+processing_subject=13/15 pid=P18
+included_subjects=13
+processing_subject=14/15 pid=P20
+included_subjects=14
+processing_subject=15/15 pid=P22
+included_subjects=15
+test=ROI band/window Wilcoxon signed-rank with FDR
+subjects=15
+trial_counts: Unassisted mean=7.73, range=3-13; LLM-assisted mean=4.87, range=1-13
+tfr_samples: subjects=15, freqs=25, times=601
+roi=Frontal channels=Fp1,Fp2,F3,Fz,F4,F7,F8 input_shape=(15, 25, 601)
+roi=Parietal channels=P3,Pz,P4,P7,P8 input_shape=(15, 25, 601)
+tests=4
+significant_tests=4
+Parietal Theta Post_0_4: 4-8Hz, 0.0-4.0s, W=17.0, p=0.01245, fdr=0.02557, LLM-assisted > Unassisted
+Parietal Theta Post_1_2: 4-8Hz, 1.0-2.0s, W=21.0, p=0.02557, fdr=0.02557, LLM-assisted > Unassisted
+Parietal Theta Post_2_3: 4-8Hz, 2.0-3.0s, W=19.0, p=0.01807, fdr=0.02557, LLM-assisted > Unassisted
+Frontal Alpha Post_0_1: 8-13Hz, 0.0-1.0s, W=20.0, p=0.02155, fdr=0.02557, Unassisted > LLM-assisted

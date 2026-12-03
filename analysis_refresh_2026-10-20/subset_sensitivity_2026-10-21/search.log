@@ -1,0 +1,67 @@
+SCREEN COMPLETE        size  sum
+n_old           
+0         1    0
+1         8    0
+2        28    0
+3        56    0
+4        70    0
+5        56    1
+6        28    2
+7         8    2
+8         1    1
+ELIGIBLE  mask  n_old                                                                                                                       old_files
+   79      5                                                P11_control_A2;P11_control_B1;P11_treatment_A3;P11_treatment_B3;P20_treatment_A4
+   95      6                                 P11_control_A2;P11_control_B1;P11_treatment_A3;P11_treatment_B3;P20_control_A2;P20_treatment_A4
+  111      6                                 P11_control_A2;P11_control_B1;P11_treatment_A3;P11_treatment_B3;P20_control_B1;P20_treatment_A4
+  127      7                  P11_control_A2;P11_control_B1;P11_treatment_A3;P11_treatment_B3;P20_control_A2;P20_control_B1;P20_treatment_A4
+  239      7                P11_control_A2;P11_control_B1;P11_treatment_A3;P11_treatment_B3;P20_control_B1;P20_treatment_A4;P20_treatment_B2
+  255      8 P11_control_A2;P11_control_B1;P11_treatment_A3;P11_treatment_B3;P20_control_A2;P20_control_B1;P20_treatment_A4;P20_treatment_B2
+STARTSTART  case_05_old_mask_079case_05_old_mask_079START   wallaserp_behavior_correlationsSTART
+case_05_old_mask_079
+  case_05_old_mask_079 relative_psd_analysis
+erp_cluster
+DONE case_05_old_mask_079 erp_behavior_correlations 14 seconds
+DONE case_05_old_mask_079 relative_psd_analysis 16 seconds
+DONE case_05_old_mask_079 wallas 116 seconds
+DONE case_05_old_mask_079 erp_cluster 130 seconds
+CLAIMS case_05_old_mask_079 17 /18; failed: ['ddtf_Theta_Occipital_Parietal']
+START STARTcase_06_old_mask_095START   STARTerp_behavior_correlations case_06_old_mask_095case_06_old_mask_095 case_06_old_mask_095wallas
+  
+relative_psd_analysiserp_cluster
+
+DONE case_06_old_mask_095 erp_behavior_correlations 14 seconds
+DONE case_06_old_mask_095 relative_psd_analysis 16 seconds
+DONE case_06_old_mask_095 wallas 118 seconds
+DONE case_06_old_mask_095 erp_cluster 133 seconds
+CLAIMS case_06_old_mask_095 17 /18; failed: ['ddtf_Theta_Occipital_Parietal']
+STARTSTART  STARTcase_06_old_mask_111case_06_old_mask_111 START  case_06_old_mask_111 wallas
+erp_behavior_correlationscase_06_old_mask_111 
+ erp_cluster
+relative_psd_analysis
+DONE case_06_old_mask_111 erp_behavior_correlations 15 seconds
+DONE case_06_old_mask_111 relative_psd_analysis 17 seconds
+DONE case_06_old_mask_111 wallas 121 seconds
+DONE case_06_old_mask_111 erp_cluster 132 seconds
+CLAIMS case_06_old_mask_111 18 /18; failed: []
+STARTSTART  case_06_old_mask_111STARTcase_06_old_mask_111  erp_tfr_tf_cluster_pre_eventSTART case_06_old_mask_111erp_condition_comparison
+  ahaMoment_count
+case_06_old_mask_111
+ wholesession_psd
+DONE case_06_old_mask_111 ahaMoment_count 9 seconds
+START case_06_old_mask_111 wholesession_rpsd
+DONE case_06_old_mask_111 erp_tfr_tf_cluster_pre_event 15 seconds
+START case_06_old_mask_111 wholesession_connectivity
+DONE case_06_old_mask_111 erp_condition_comparison 20 seconds
+START case_06_old_mask_111 wholesession_ddtf
+DONE case_06_old_mask_111 wholesession_rpsd 20 seconds
+START case_06_old_mask_111 mapping
+DONE case_06_old_mask_111 mapping 3 seconds
+START case_06_old_mask_111 legacy_spectral
+DONE case_06_old_mask_111 wholesession_psd 48 seconds
+START case_06_old_mask_111 legacy_connectivity
+DONE case_06_old_mask_111 legacy_spectral 20 seconds
+START case_06_old_mask_111 tfr_paper
+DONE case_06_old_mask_111 tfr_paper 16 seconds
+DONE case_06_old_mask_111 legacy_connectivity 120 seconds
+DONE case_06_old_mask_111 wholesession_ddtf 165 seconds
+DONE case_06_old_mask_111 wholesession_connectivity 181 seconds

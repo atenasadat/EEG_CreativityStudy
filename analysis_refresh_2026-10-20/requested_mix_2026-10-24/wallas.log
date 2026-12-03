@@ -1,0 +1,162 @@
+CELL 2 START
+CELL 2 DONE
+CELL 4 START
+EEG sessions: 76 | subjects: 19
+CELL 4 DONE
+CELL 6 START
+Rows without timestamp (dropped):
+     Pid condition name Timestamp Wallas Step
+2100  P4         C   B4       NaN          []
+Sheet sessions: 76
+Sheet sessions without EEG: []
+EEG sessions without sheet: []
+CELL 6 DONE
+CELL 8 START
+delay_source
+aha pairs    53
+none (0)     23
+Name: count, dtype: int64
+Sessions with residual > 2 s:
+    Pid condition task        pair_diffs_sec  delay_sec  max_abs_resid_sec
+44  P15   control   A2  [-1.66, -0.66, 1.42]     -0.660              2.083
+57  P18   control   B2         [-2.39, 1.92]     -0.233              2.157
+61  P20   control   B1   [0.34, -0.32, 2.51]      0.343              2.170
+68  P22   control   A1  [2.51, -2.16, -2.16]     -2.157              4.667
+CELL 8 DONE
+CELL 10 START
+Illumination-only rows with no earlier step: []
+CELL 10 DONE
+CELL 12 START
+Segments: 2540
+CELL 12 DONE
+CELL 14 START
+Sessions fully covered: 76 / 76
+Subjects: 19
+Uncoded (empty sheet rows): 6965.3 s of 68543.2 s clean EEG
+CELL 14 DONE
+CELL 15 START
+CELL 15 DONE
+CELL 17 START
+EEG aha markers: 201
+CELL 17 DONE
+CELL 19 START
+CELL 19 DONE
+CELL 20 START
+Epochs: 29249
+CELL 20 DONE
+CELL 21 START
+Subjects per condition x step (>= 10 epochs):
+condition        control  treatment
+step                               
+Preparation           18         19
+Idea generation       19         18
+Implementation        19         19
+Verification          18         18
+Baseline sources:
+CELL 21 DONE
+CELL 23 START
+CELL 23 DONE
+CELL 25 START
+CELL 25 DONE
+CELL 26 START
+CELL 26 DONE
+CELL 28 START
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/.venv/lib/python3.9/site-packages/statsmodels/regression/mixed_linear_model.py:2237: ConvergenceWarning: The MLE may be on the boundary of the parameter space.
+  warnings.warn(msg, ConvergenceWarning)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/.venv/lib/python3.9/site-packages/statsmodels/regression/mixed_linear_model.py:2237: ConvergenceWarning: The MLE may be on the boundary of the parameter space.
+  warnings.warn(msg, ConvergenceWarning)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/.venv/lib/python3.9/site-packages/statsmodels/regression/mixed_linear_model.py:2237: ConvergenceWarning: The MLE may be on the boundary of the parameter space.
+  warnings.warn(msg, ConvergenceWarning)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/.venv/lib/python3.9/site-packages/statsmodels/regression/mixed_linear_model.py:2237: ConvergenceWarning: The MLE may be on the boundary of the parameter space.
+  warnings.warn(msg, ConvergenceWarning)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/.venv/lib/python3.9/site-packages/statsmodels/regression/mixed_linear_model.py:2237: ConvergenceWarning: The MLE may be on the boundary of the parameter space.
+  warnings.warn(msg, ConvergenceWarning)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/.venv/lib/python3.9/site-packages/statsmodels/regression/mixed_linear_model.py:2237: ConvergenceWarning: The MLE may be on the boundary of the parameter space.
+  warnings.warn(msg, ConvergenceWarning)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/.venv/lib/python3.9/site-packages/statsmodels/regression/mixed_linear_model.py:2237: ConvergenceWarning: The MLE may be on the boundary of the parameter space.
+  warnings.warn(msg, ConvergenceWarning)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/.venv/lib/python3.9/site-packages/statsmodels/regression/mixed_linear_model.py:2237: ConvergenceWarning: The MLE may be on the boundary of the parameter space.
+  warnings.warn(msg, ConvergenceWarning)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/.venv/lib/python3.9/site-packages/statsmodels/regression/mixed_linear_model.py:2237: ConvergenceWarning: The MLE may be on the boundary of the parameter space.
+  warnings.warn(msg, ConvergenceWarning)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/.venv/lib/python3.9/site-packages/statsmodels/regression/mixed_linear_model.py:2237: ConvergenceWarning: The MLE may be on the boundary of the parameter space.
+  warnings.warn(msg, ConvergenceWarning)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/.venv/lib/python3.9/site-packages/statsmodels/regression/mixed_linear_model.py:2237: ConvergenceWarning: The MLE may be on the boundary of the parameter space.
+  warnings.warn(msg, ConvergenceWarning)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/.venv/lib/python3.9/site-packages/statsmodels/regression/mixed_linear_model.py:2237: ConvergenceWarning: The MLE may be on the boundary of the parameter space.
+  warnings.warn(msg, ConvergenceWarning)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/.venv/lib/python3.9/site-packages/statsmodels/regression/mixed_linear_model.py:2237: ConvergenceWarning: The MLE may be on the boundary of the parameter space.
+  warnings.warn(msg, ConvergenceWarning)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/.venv/lib/python3.9/site-packages/statsmodels/regression/mixed_linear_model.py:2237: ConvergenceWarning: The MLE may be on the boundary of the parameter space.
+  warnings.warn(msg, ConvergenceWarning)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/.venv/lib/python3.9/site-packages/statsmodels/regression/mixed_linear_model.py:2237: ConvergenceWarning: The MLE may be on the boundary of the parameter space.
+  warnings.warn(msg, ConvergenceWarning)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/.venv/lib/python3.9/site-packages/statsmodels/regression/mixed_linear_model.py:2237: ConvergenceWarning: The MLE may be on the boundary of the parameter space.
+  warnings.warn(msg, ConvergenceWarning)
+Q1 all Wallas steps combined:
+No FDR-significant results.
+Q1 mixed-model tests:
+No FDR-significant results.
+Q1 paired tests within each Wallas step:
+No FDR-significant results.
+CELL 28 DONE
+CELL 30 START
+MVAR order: AIC -> 5 (used), BIC -> 3 (1000 sampled windows)
+Q1 Wallas-only dDTF condition-related tests:
+
+                           feature  ...  mean_treatment_minus_control
+5   Alpha Parietal->Occipital dDTF  ...                     -0.063706
+11  Theta Parietal->Occipital dDTF  ...                     -0.065065
+2    Alpha Occipital->Frontal dDTF  ...                     -0.024387
+
+[3 rows x 13 columns]
+dDTF windows used: 13656 | unstable excluded: 82
+CELL 30 DONE
+CELL 31 START
+Q1 dDTF post-hoc significant Wallas steps only:
+No FDR-significant post-hoc steps.
+CELL 31 DONE
+CELL 34 START
+Temporal cluster permutation tests
+                                    feature  ...  cluster_p_fdr
+1  Posterior alpha (rel. power) vs baseline  ...       0.029940
+0    Frontal theta (rel. power) vs baseline  ...       0.320359
+2  Posterior alpha (rel. power) vs baseline  ...       0.487026
+
+[3 rows x 10 columns]
+CELL 34 DONE
+CELL 36 START
+Q2 Wallas-only dDTF state-related tests:
+No FDR-significant results.
+dDTF windows: {'n_windows No AI interaction': 4776, 'n_windows AI interaction': 1123}
+CELL 36 DONE
+CELL 38 START
+Epochs per window, step and state:
+state                   AI interaction  No AI interaction
+window step                                              
+35-45% Idea generation             115                669
+       Implementation              296               1004
+       Preparation                  34                157
+       Verification                 10                236
+65-75% Idea generation              82                396
+       Implementation              347               1138
+       Preparation                  54                 39
+       Verification                 51                358
+Participants with both states:
+step    Idea generation  Implementation  Preparation  Verification
+window                                                            
+35-45%              4.0            10.0          1.0           1.0
+65-75%              2.0            11.0          NaN           2.0
+CELL 38 DONE
+Posterior ROI, Implementation, 5% sub-bins:
+   window sub_bin  n  mean_ai_minus_no_ai       t
+0  35-45%  30-35%  4               0.0131  2.0247
+1  35-45%  35-40%  4              -0.0007 -0.1014
+2  35-45%  40-45%  5               0.0003  0.0426
+3  35-45%  45-50%  2               0.0376     NaN
+4  65-75%  60-65%  4               0.0004  0.0286
+5  65-75%  65-70%  4              -0.0154 -1.3879
+6  65-75%  70-75%  2              -0.0146     NaN
+7  65-75%  75-80%  4               0.0005  0.1542
+Sub-window clusters (|t| above threshold in adjacent sub-bins):
+No sub-bin reaches the cluster threshold.

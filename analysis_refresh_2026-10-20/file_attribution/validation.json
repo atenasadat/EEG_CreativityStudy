@@ -1,0 +1,12 @@
+[
+  {
+    "version": "original",
+    "theta_p_fdr": 0.0301513671875,
+    "alpha_clusters_reproduced": 4
+  },
+  {
+    "version": "updated",
+    "theta_p_fdr": 0.12054443359375,
+    "alpha_clusters_reproduced": 2
+  }
+]

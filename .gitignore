@@ -20,3 +20,7 @@ SSH FS - carc/
 ML/
 Fractals/
 Paper/
+
+# raw/intermediate cleaning data and the mid-cleaning prep script
+Data/
+Cleaning/prepare_midcleaning.m

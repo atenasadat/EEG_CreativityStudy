@@ -1,4 +1,4 @@
-"""Main-paper result: post-insight TFR alpha/theta differences.
+"""Pre- and post-insight TFR alpha/theta comparisons.
 
 This script computes event-locked Morlet power around confirmed aha moments,
 tests ROI-band windows, and saves the TFR ROI grid and power-profile figures.
@@ -46,15 +46,19 @@ TFR_GRID_ROIS = ["Frontal", "Central", "Parietal", "Occipital", "Temporal"]
 CHANNELS = sorted({ch for channels in ROIS.values() for ch in channels})
 FREQS = np.arange(1.0, 50.0, 2.0)
 CYCL_DIV = 2.0
-EPOCH_WINDOW = (-2.5, 5)
-BASELINE_WINDOW = (-2.5, -2.0)
-SEARCH_WINDOW = (0.0, 4.0)
+EPOCH_WINDOW = (-6.5, 5)
+BASELINE_WINDOW = (-5.5, -5.0)
+SEARCH_WINDOW = (-4.0, 4.0)
 DECIM = 2
 N_PERMUTATIONS = 500
 ALPHA = 0.05
 SEED = 0
 
 ROI_BAND_WINDOWS = [
+    ("Parietal", "Theta", "Pre_4_0", 4, 8, -4.0, 0.0),
+    ("Parietal", "Theta", "Pre_2_1", 4, 8, -2.0, -1.0),
+    ("Parietal", "Theta", "Pre_3_2", 4, 8, -3.0, -2.0),
+    ("Frontal", "Alpha", "Pre_1_0", 8, 13, -1.0, 0.0),
     ("Parietal", "Theta", "Post_0_4", 4, 8, 0.0, 4.0),
     ("Parietal", "Theta", "Post_1_2", 4, 8, 1.0, 2.0),
     ("Parietal", "Theta", "Post_2_3", 4, 8, 2.0, 3.0),
@@ -62,6 +66,8 @@ ROI_BAND_WINDOWS = [
 ]
 
 POWER_PLOT_COMPARISONS = [
+    ("Parietal", "Theta", "Pre_4_0", 4, 8, -4.0, 0.0),
+    ("Frontal", "Alpha", "Pre_1_0", 8, 13, -1.0, 0.0),
     ("Parietal", "Theta", "Post_0_4", 4, 8, 0.0, 4.0),
     ("Frontal", "Alpha", "Post_0_1", 8, 13, 0.0, 1.0),
 ]
@@ -295,7 +301,9 @@ def plot_power_profiles(control_by_roi, treatment_by_roi, times, output_path):
     output_path = os.path.abspath(output_path)
     plt.rcParams.update({"font.family": "Times New Roman"})
     colors = {CONTROL_LABEL: "#0057B8", TREATMENT_LABEL: "#D00000"}
-    fig, axes = plt.subplots(2, 2, figsize=(10, 5.2), constrained_layout=True)
+    n_rows = len(POWER_PLOT_COMPARISONS)
+    fig, axes = plt.subplots(n_rows, 2, figsize=(10, 2.6 * n_rows),
+                             squeeze=False, constrained_layout=True)
 
     for row_idx, (roi_name, band, window, fmin, fmax, tmin, tmax) in enumerate(
         POWER_PLOT_COMPARISONS
@@ -355,6 +363,7 @@ def plot_power_profiles(control_by_roi, treatment_by_roi, times, output_path):
         freq_ax.set_xlabel("Frequency (Hz)")
         freq_ax.set_ylabel("Power (db)")
         freq_ax.set_xlim(left=0)
+        freq_ax.set_title(f"{roi_name} {band}: {tmin:g} to {tmax:g} s")
         freq_ax.legend(frameon=False, loc="lower right")
 
         for edge in (tmin, tmax):
@@ -389,7 +398,8 @@ def plot_power_profiles(control_by_roi, treatment_by_roi, times, output_path):
         )
         time_ax.set_xlabel("Time (s)")
         time_ax.set_ylabel("Power (db)")
-        time_ax.set_xlim(left=0, right=times[-1])
+        time_ax.axvline(0, color="black", linewidth=1)
+        time_ax.set_xlim(left=SEARCH_WINDOW[0], right=times[-1])
         time_ax.legend(frameon=False, loc="lower right")
 
     fig.savefig(output_path, dpi=300, bbox_inches="tight")
@@ -440,7 +450,8 @@ def plot_tfr_roi_grid(control_by_roi, treatment_by_roi, times, output_path):
                 vmax=vmax,
             )
             images.append(im)
-            ax.set_xlim(left=0, right=times[-1])
+            ax.set_xlim(left=SEARCH_WINDOW[0], right=times[-1])
+            ax.axvline(0, color="black", linewidth=1)
             ax.set_xlabel("Time from event (s)")
             if col == 0:
                 ax.set_ylabel(f"{CONTROL_LABEL}\nFrequency (Hz)" if row == 0 else f"{TREATMENT_LABEL}\nFrequency (Hz)")

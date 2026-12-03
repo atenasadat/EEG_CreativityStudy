@@ -1,0 +1,943 @@
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 1 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 4 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 1 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Data file name in EEG.data (P13_treatment_B3_postcleaning1.fdt) is incorrect, the file name must have changed on disk, using the correct file name (P13_control_B3_postcleaning1.fdt).
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 1 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 1 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 1 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 1 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 1 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 1 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 1 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 1 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 1 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 2 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 1 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 1 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 1 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 2 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 1 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Data file name in EEG.data (P4_treatment_B4_postcleaning4.fdt) is incorrect, the file name must have changed on disk, using the correct file name (P4_control_B4_postcleaning4.fdt).
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Data file name in EEG.data (P4_treatment_B4_postcleaning4.fdt) is incorrect, the file name must have changed on disk, using the correct file name (P5_treatment_B4_postcleaning4.fdt).
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 1 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 1 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 1 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 1 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 1 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Data file name in EEG.data (P9_treatment_A2_postcleaning1.fdt) is incorrect, the file name must have changed on disk, using the correct file name (P9_treatment_A4_postcleaning1.fdt).
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Data file name in EEG.data (P4_treatment_B4_postcleaning4.fdt) is incorrect, the file name must have changed on disk, using the correct file name (P4_control_B4_postcleaning4.fdt).
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:260: RuntimeWarning: Concatenation of Annotations within Epochs is not supported yet. All annotations will be dropped.
+  return mne.concatenate_epochs(epoch_list, verbose=False)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:260: RuntimeWarning: Concatenation of Annotations within Epochs is not supported yet. All annotations will be dropped.
+  return mne.concatenate_epochs(epoch_list, verbose=False)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:260: RuntimeWarning: Concatenation of Annotations within Epochs is not supported yet. All annotations will be dropped.
+  return mne.concatenate_epochs(epoch_list, verbose=False)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Data file name in EEG.data (P4_treatment_B4_postcleaning4.fdt) is incorrect, the file name must have changed on disk, using the correct file name (P5_treatment_B4_postcleaning4.fdt).
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:260: RuntimeWarning: Concatenation of Annotations within Epochs is not supported yet. All annotations will be dropped.
+  return mne.concatenate_epochs(epoch_list, verbose=False)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 1 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:260: RuntimeWarning: Concatenation of Annotations within Epochs is not supported yet. All annotations will be dropped.
+  return mne.concatenate_epochs(epoch_list, verbose=False)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 1 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:260: RuntimeWarning: Concatenation of Annotations within Epochs is not supported yet. All annotations will be dropped.
+  return mne.concatenate_epochs(epoch_list, verbose=False)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 1 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:260: RuntimeWarning: Concatenation of Annotations within Epochs is not supported yet. All annotations will be dropped.
+  return mne.concatenate_epochs(epoch_list, verbose=False)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 1 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:260: RuntimeWarning: Concatenation of Annotations within Epochs is not supported yet. All annotations will be dropped.
+  return mne.concatenate_epochs(epoch_list, verbose=False)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Data file name in EEG.data (P9_treatment_A2_postcleaning1.fdt) is incorrect, the file name must have changed on disk, using the correct file name (P9_treatment_A4_postcleaning1.fdt).
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:260: RuntimeWarning: Concatenation of Annotations within Epochs is not supported yet. All annotations will be dropped.
+  return mne.concatenate_epochs(epoch_list, verbose=False)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 1 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:260: RuntimeWarning: Concatenation of Annotations within Epochs is not supported yet. All annotations will be dropped.
+  return mne.concatenate_epochs(epoch_list, verbose=False)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:260: RuntimeWarning: Concatenation of Annotations within Epochs is not supported yet. All annotations will be dropped.
+  return mne.concatenate_epochs(epoch_list, verbose=False)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:260: RuntimeWarning: Concatenation of Annotations within Epochs is not supported yet. All annotations will be dropped.
+  return mne.concatenate_epochs(epoch_list, verbose=False)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 4 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Data file name in EEG.data (P13_treatment_B3_postcleaning1.fdt) is incorrect, the file name must have changed on disk, using the correct file name (P13_control_B3_postcleaning1.fdt).
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:260: RuntimeWarning: Concatenation of Annotations within Epochs is not supported yet. All annotations will be dropped.
+  return mne.concatenate_epochs(epoch_list, verbose=False)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 1 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:260: RuntimeWarning: Concatenation of Annotations within Epochs is not supported yet. All annotations will be dropped.
+  return mne.concatenate_epochs(epoch_list, verbose=False)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 1 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:260: RuntimeWarning: Concatenation of Annotations within Epochs is not supported yet. All annotations will be dropped.
+  return mne.concatenate_epochs(epoch_list, verbose=False)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 1 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:260: RuntimeWarning: Concatenation of Annotations within Epochs is not supported yet. All annotations will be dropped.
+  return mne.concatenate_epochs(epoch_list, verbose=False)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 1 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:260: RuntimeWarning: Concatenation of Annotations within Epochs is not supported yet. All annotations will be dropped.
+  return mne.concatenate_epochs(epoch_list, verbose=False)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 1 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:260: RuntimeWarning: Concatenation of Annotations within Epochs is not supported yet. All annotations will be dropped.
+  return mne.concatenate_epochs(epoch_list, verbose=False)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 1 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:260: RuntimeWarning: Concatenation of Annotations within Epochs is not supported yet. All annotations will be dropped.
+  return mne.concatenate_epochs(epoch_list, verbose=False)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:260: RuntimeWarning: Concatenation of Annotations within Epochs is not supported yet. All annotations will be dropped.
+  return mne.concatenate_epochs(epoch_list, verbose=False)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 1 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:260: RuntimeWarning: Concatenation of Annotations within Epochs is not supported yet. All annotations will be dropped.
+  return mne.concatenate_epochs(epoch_list, verbose=False)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:260: RuntimeWarning: Concatenation of Annotations within Epochs is not supported yet. All annotations will be dropped.
+  return mne.concatenate_epochs(epoch_list, verbose=False)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 1 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:260: RuntimeWarning: Concatenation of Annotations within Epochs is not supported yet. All annotations will be dropped.
+  return mne.concatenate_epochs(epoch_list, verbose=False)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:260: RuntimeWarning: Concatenation of Annotations within Epochs is not supported yet. All annotations will be dropped.
+  return mne.concatenate_epochs(epoch_list, verbose=False)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 1 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 2 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:260: RuntimeWarning: Concatenation of Annotations within Epochs is not supported yet. All annotations will be dropped.
+  return mne.concatenate_epochs(epoch_list, verbose=False)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 1 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:260: RuntimeWarning: Concatenation of Annotations within Epochs is not supported yet. All annotations will be dropped.
+  return mne.concatenate_epochs(epoch_list, verbose=False)
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Unknown types found, setting as type EEG:
+gnd: ['A1', 'A2']
+ref: ['Pz']
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: Limited 1 annotation(s) that were expanding outside the data range.
+  raw = mne.io.read_raw_eeglab(
+/Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/original/ERP/erp_shared.py:65: RuntimeWarning: The data contains 'boundary' events, indicating data discontinuities. Be cautious of filtering and epoching around these events.
+  raw = mne.io.read_raw_eeglab(
+
+ACTIVE CONDITION COMPARISON
+  Cluster51 only: P3/C3/F3, -450 to -297 ms
+-> P4: control=13 treatment=13 aha epochs
+-> P5: control=7 treatment=4 aha epochs
+-> P6: control=7 treatment=3 aha epochs
+-> P7: control=9 treatment=2 aha epochs
+-> P9: control=6 treatment=4 aha epochs
+-> P10: control=12 treatment=10 aha epochs
+-> P11: control=6 treatment=1 aha epochs
+-> P13: control=11 treatment=7 aha epochs
+-> P14: control=10 treatment=2 aha epochs
+-> P15: control=10 treatment=6 aha epochs
+-> P16: control=3 treatment=4 aha epochs
+-> P17: control=5 treatment=2 aha epochs
+-> P18: control=6 treatment=7 aha epochs
+-> P20: control=6 treatment=6 aha epochs
+-> P22: control=5 treatment=2 aha epochs
+
+TRIAL COUNTS USED IN CLUSTER51 TEST
+  Control: mean=7.73, SD=2.91, median=7, range=3-13
+  Treatment: mean=4.87, SD=3.36, median=4, range=1-13
+  Total control/treatment epoch ratio: 1.59x
+
+Cluster51_ROI
+  Cluster 51 pre-aha ERP: mean diff=+6.334e+00, W=4.0, Wilcoxon p=0.0004, FDR p=0.0004 (exact), diff normality Shapiro p=0.0002 (non-normal)
+
+TRIAL-COUNT CONTROL: CONTROL SUBSAMPLED TO MATCH TREATMENT
+  Iterations: 5000
+  Subjects per iteration: 15
+  Mean diff median=+6.158e+00, 95% range=+3.766e+00 to +9.561e+00
+  Wilcoxon p median=0.0026, 95% range=0.0001 to 0.0637
+  Percent of subsamples with p<0.05: 96.7%

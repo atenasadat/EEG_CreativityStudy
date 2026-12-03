@@ -423,7 +423,8 @@ class Scene:
         # matching edges hide the hairline seams matplotlib leaves between faces
         edges = rgba.copy() if rgba[:, 3].min() == 1 else "none"
         ax.add_collection3d(Poly3DCollection(self.rr[self.tris], facecolors=rgba,
-                                             edgecolors=edges, linewidths=0.2))
+                                             edgecolors=edges, linewidths=0.2,
+                                             rasterized=self.shade is shade_cortex))
         ax.set_proj_type("ortho")
         ax.view_init(*self.views[view])
         for setter, c in zip((ax.set_xlim, ax.set_ylim, ax.set_zlim), self.center):
@@ -474,6 +475,7 @@ def shade_cortex(scene, view):
     lam = np.clip(vn @ light, 0, 1)[scene.tris].mean(axis=1)
     base = np.where(scene.sulc[scene.tris].mean(axis=1) > 0, 0.68, 0.86)
     grey = np.clip(base * (0.62 + 0.45 * lam), 0, 1)
+    grey = 0.42 + 0.58 * grey  # lighter cortex, retaining the sulcal shading
     return np.column_stack([grey, grey, grey, np.ones_like(grey)])
 
 
@@ -594,6 +596,9 @@ def draw_roi_network(ax, view, scene, ch_names, xyz, nodes, arrows, norm, cmap):
         else:  # faded toward grey
             color = 0.35 * np.array(cmap(frac)) + 0.65 * scene.faded_rgb
             width, alpha = 0.9 + 0.8 * frac, 0.55
+        if scene.shade is shade_cortex:
+            width *= 1.3 if sig else 1.15
+            alpha = 1.0 if sig else 0.75
         ax.plot(*pts[trim].T, color=color, linewidth=width, alpha=alpha,
                 solid_capstyle="round", linestyle="-" if sig else (0, (3, 2)))
         ax.add_artist(Arrow3D(pts[-7], pts[-5], arrowstyle="-|>", color=color,
@@ -633,7 +638,12 @@ def plot_ddtf_networks(tests, question="q1", surface="head"):
     def top(arrows, key):
         return sorted(arrows, key=key)[:DDTF_TOP_EDGES]
 
-    bands = {"Theta": "4–8 Hz", "Alpha": "8–13 Hz"}
+    band_labels = {"Theta": "4–8 Hz", "Alpha": "8–13 Hz", "Beta": "13–30 Hz"}
+    bands = {band: label for band, label in band_labels.items()
+             if any(row[0] == band for row in table)}
+    if question == "q1" and surface == "brain" and len(bands) != 3:
+        raise ValueError("Q1 brain networks require Theta, Alpha, and Beta results. "
+                         "Rerun the notebook dDTF analysis before plotting.")
     rows = []
     for band in bands:
         sel = [r for r in table if r[0] == band]
@@ -648,44 +658,76 @@ def plot_ddtf_networks(tests, question="q1", surface="head"):
     views = list(scene.views)
     ink, muted = "#1A1A1A", "#4D4D4D"
 
-    with plt.rc_context({"font.family": "serif", "font.serif": ["Times New Roman"],
-                         "mathtext.fontset": "stix"}):
-        fig_w = 3.6 * len(views) + 3.2
-        fig = plt.figure(figsize=(fig_w, 3.6 * len(rows) + 2.6), dpi=300)
+    with plt.rc_context({"font.family": "Times New Roman",
+                         "mathtext.fontset": "custom", "mathtext.rm": "Times New Roman",
+                         "mathtext.it": "Times New Roman:italic",
+                         "mathtext.bf": "Times New Roman:bold"}):
+        horizontal = surface == "brain"
+        panel_w = 3.6 * len(views) + 3.2
+        fig_w = 3.6 * len(views) * len(bands) + 3.2 if horizontal else panel_w
+        fig = plt.figure(figsize=(fig_w, 14.2 if horizontal else 3.6 * len(rows) + 2.6), dpi=300)
         # row labels need a fixed width in inches whatever the number of view columns
         left, right, top_y, bottom_y = 0.075 + 2.7 / fig_w, 0.985, 0.965, 0.115
         cell_w = (right - left) / len(views)
         cell_h = (top_y - bottom_y) / len(rows)
+        if horizontal:
+            panel_gap = 0.018
+            panel_left = 0.02 + 2.7 / fig_w  # one shared column of row labels
+            panel_width = (0.985 - panel_left - panel_gap * (len(bands) - 1)) / len(bands)
+            top_y, bottom_y = 0.90, 0.16
+            cell_h = (top_y - bottom_y) / 3
+            cell_w = panel_width / len(views)
 
         # shaded panel behind each band's rows, band name running down its left edge
         for b, band in enumerate(bands):
+            if horizontal:
+                panel_x = panel_left + b * (panel_width + panel_gap)
+                fig.patches.append(FancyBboxPatch(
+                    (panel_x, bottom_y), panel_width, 0.81, transform=fig.transFigure,
+                    boxstyle="round,pad=0,rounding_size=0.008", facecolor="#F5F6F859",
+                    edgecolor="#D9DCE1", linewidth=1.0, zorder=-1))
+                fig.text(panel_x + panel_width / 2, 0.945, f"{band}  ({bands[band]})",
+                         fontsize=30, fontweight="bold", ha="center", va="center", color=ink)
+                for c, view in enumerate(views):
+                    fig.text(panel_x + (c + 0.5) * cell_w, 0.915,
+                             scene.view_titles[view], fontsize=24, fontstyle="italic",
+                             ha="center", va="center", color=muted)
+                continue
             y1 = top_y - 3 * b * cell_h
             y0 = y1 - 3 * cell_h
             fig.patches.append(FancyBboxPatch(
                 (0.025, y0 + 0.004), 0.96, 3 * cell_h - 0.008, transform=fig.transFigure,
-                boxstyle="round,pad=0,rounding_size=0.008", facecolor="#F5F6F8",
+                boxstyle="round,pad=0,rounding_size=0.008", facecolor="#F5F6F859",
                 edgecolor="#D9DCE1", linewidth=1.0, zorder=-1))
             fig.text(0.045, (y0 + y1) / 2, f"{band}  ({bands[band]})", rotation=90,
                      fontsize=30, fontweight="bold", ha="center", va="center", color=ink)
 
         for r, (band, label, arrows, nrm, cmap) in enumerate(rows):
-            y0 = top_y - (r + 1) * cell_h
+            if horizontal:
+                panel_x = panel_left + (r // 3) * (panel_width + panel_gap)
+                left = panel_x
+            y0 = top_y - ((r % 3 if horizontal else r) + 1) * cell_h
             for c, view in enumerate(views):
                 ax = fig.add_axes([left + c * cell_w, y0, cell_w, cell_h], projection="3d")
                 ax.patch.set_alpha(0)
                 draw_roi_network(ax, view, scene, ch_names, xyz, nodes, arrows, nrm, cmap)
-            fig.text(0.075, y0 + cell_h / 2, label, fontsize=26, ha="left", va="center",
-                     color=ink)
-        for c, view in enumerate(views):
+            if not horizontal or r < 3:
+                fig.text(0.02 if horizontal else 0.075, y0 + cell_h / 2, label,
+                         fontsize=26, ha="left", va="center", color=ink)
+        for c, view in enumerate([] if horizontal else views):
             fig.text(left + (c + 0.5) * cell_w, top_y + 0.004, scene.view_titles[view],
                      fontsize=24, fontstyle="italic", ha="center", va="bottom", color=muted)
 
-        for rect, cmap, lo, hi, caption in [
+        colorbars = [
             ([0.27, 0.072, 0.46, 0.009], STRENGTH_CMAP, f"{norm.vmin:.3f}", f"{norm.vmax:.3f}",
-             r"Mean dDTF, source $\rightarrow$ target"),
+             "Mean dDTF, source → target"),
             ([0.27, 0.022, 0.46, 0.009], P_CMAP, f"p = {ALPHA_SIG}", "p ≤ 0.001",
              "P values"),
-        ]:
+        ]
+        if horizontal:
+            colorbars[0] = ([0.12, 0.065, 0.28, 0.015], *colorbars[0][1:])
+            colorbars[1] = ([0.61, 0.065, 0.28, 0.015], *colorbars[1][1:])
+        for rect, cmap, lo, hi, caption in colorbars:
             cax = fig.add_axes(rect)
             cax.imshow(np.linspace(0, 1, 256)[None, :], aspect="auto", cmap=cmap)
             cax.set_xticks([])
@@ -694,17 +736,14 @@ def plot_ddtf_networks(tests, question="q1", surface="head"):
                 spine.set_edgecolor("#888888")
                 spine.set_linewidth(0.8)
             cax.text(-0.015, 0.5, lo, transform=cax.transAxes, ha="right", va="center",
-                     fontsize=22, color=ink)
+                     fontsize=32, color=ink)
             cax.text(1.015, 0.5, hi, transform=cax.transAxes, ha="left", va="center",
-                     fontsize=22, color=ink)
-            cax.set_title(caption, fontsize=22, pad=7, color=ink)
+                     fontsize=32, color=ink)
+            cax.set_title(caption, fontsize=32, pad=12, color=ink)
 
-        # border around the whole figure
-        fig.patches.append(Rectangle((0.004, 0.0 - 0.008), 0.992, 0.996, transform=fig.transFigure,
-                                     fill=False, edgecolor="#333333", linewidth=2.0))
         fig_dir = WALLAS_FIG_DIR
         ensure_dir(fig_dir)
-        for ext in ("png", "svg"):
+        for ext in ("png", "svg", "pdf"):
             fname = os.path.abspath(os.path.join(fig_dir, f"{out_name}.{ext}"))
             fig.savefig(fname, bbox_inches="tight", pad_inches=0.15, facecolor="white")
             print(f"Saved: {fname}")

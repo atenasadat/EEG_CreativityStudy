@@ -1,0 +1,130 @@
+
+WHOLE-SESSION CONNECTIVITY
+Matched subjects/files: N=19
+Baseline correction first: baseline-file channel mean is subtracted from task EEG.
+
+[1/19] P3: loading whole-session files
+  baseline source: P3: fallback baseline 0.000-10.020s before first trigger 5@10.020s
+  coherence extracted
+
+[2/19] P4: loading whole-session files
+  baseline source: P4_baseline_ICA.set
+  coherence extracted
+
+[3/19] P5: loading whole-session files
+  baseline source: P5_baseline_ICA.set
+  coherence extracted
+
+[4/19] P6: loading whole-session files
+  baseline source: P6_baseline_ICA.set
+  coherence extracted
+
+[5/19] P7: loading whole-session files
+  baseline source: P7_baseline_ICA.set
+  coherence extracted
+
+[6/19] P9: loading whole-session files
+  baseline source: P9_baseline_ICA.set
+  coherence extracted
+
+[7/19] P10: loading whole-session files
+  baseline source: P10_baseline_ICA_interpolated.set
+  coherence extracted
+
+[8/19] P11: loading whole-session files
+  baseline source: P11: fallback baseline 0.053-18.853s after beginning trigger 1@0.053s before 2@18.853s
+  coherence extracted
+
+[9/19] P12: loading whole-session files
+  baseline source: P12: fallback baseline 2.807-36.007s after beginning trigger 1@2.807s before 2@36.007s
+  coherence extracted
+
+[10/19] P13: loading whole-session files
+  baseline source: P13_baseline_ICA.set
+  coherence extracted
+
+[11/19] P14: loading whole-session files
+  baseline source: P14_baseline_ICA.set
+  coherence extracted
+
+[12/19] P15: loading whole-session files
+  baseline source: P15_baseline_ICA_interpolated.set
+  coherence extracted
+
+[13/19] P16: loading whole-session files
+  baseline source: P16_baseline_ICA.set
+  coherence extracted
+
+[14/19] P17: loading whole-session files
+  baseline source: P17_baseline_ICA.set
+  coherence extracted
+
+[15/19] P18: loading whole-session files
+  baseline source: P18_baseline_ICA.set
+  coherence extracted
+
+[16/19] P20: loading whole-session files
+  baseline source: P20_baseline_ICA_interpolated.set
+  coherence extracted
+
+[17/19] P21: loading whole-session files
+  baseline source: P21_baseline_ICA.set
+  coherence extracted
+
+[18/19] P22: loading whole-session files
+  baseline source: P22_baseline_ICA.set
+  coherence extracted
+
+[19/19] P23: loading whole-session files
+  baseline source: P23_baseline_ICA_interpolated.set
+  coherence extracted
+
+ROI coherence tests: exact paired sign-flip permutation on ROI-pair averages
+FDR is applied within each band across 15 ROI pairs.
+
+Delta: raw p<0.05 ROI pairs=0, FDR q<0.05 ROI pairs=0
+  No raw-significant ROI pairs; showing 5 smallest p-values.
+         roi_pair  mean_unassisted  mean_llm_assisted  mean_diff       p  q_fdr
+ Central-Temporal           0.1591             0.1095   -0.04959 0.06861 0.7587
+  Frontal-Frontal           0.3254             0.2893   -0.03608  0.1012 0.7587
+Temporal-Temporal           0.1243             0.1768    0.05253  0.2104 0.7741
+  Frontal-Central           0.1408             0.1146   -0.02617  0.3059 0.7741
+ Central-Parietal           0.1341            0.09849   -0.03558  0.3204 0.7741
+
+Theta: raw p<0.05 ROI pairs=0, FDR q<0.05 ROI pairs=0
+  No raw-significant ROI pairs; showing 5 smallest p-values.
+         roi_pair  mean_unassisted  mean_llm_assisted  mean_diff       p  q_fdr
+  Frontal-Frontal           0.3506             0.3105   -0.04014 0.09073 0.6878
+ Central-Temporal           0.1531             0.1187   -0.03434   0.107 0.6878
+ Central-Parietal           0.1264            0.08802   -0.03842  0.2123 0.6878
+Parietal-Parietal           0.2363             0.1858   -0.05049   0.242 0.6878
+ Frontal-Parietal           0.2082             0.1765   -0.03173  0.2444 0.6878
+
+Alpha: raw p<0.05 ROI pairs=0, FDR q<0.05 ROI pairs=0
+  No raw-significant ROI pairs; showing 5 smallest p-values.
+         roi_pair  mean_unassisted  mean_llm_assisted  mean_diff       p  q_fdr
+  Frontal-Frontal           0.3286             0.2896   -0.03897 0.07109 0.9244
+ Frontal-Parietal           0.1684             0.1509   -0.01749  0.2943 0.9244
+Parietal-Parietal           0.1761             0.1535   -0.02267  0.3481 0.9244
+  Frontal-Central           0.1114             0.1015   -0.00988  0.3583 0.9244
+ Central-Parietal           0.1095            0.09627   -0.01319  0.4246 0.9244
+
+Beta: raw p<0.05 ROI pairs=0, FDR q<0.05 ROI pairs=0
+  No raw-significant ROI pairs; showing 5 smallest p-values.
+         roi_pair  mean_unassisted  mean_llm_assisted  mean_diff      p  q_fdr
+  Frontal-Frontal           0.2713             0.2425   -0.02883 0.1851 0.9583
+ Central-Temporal           0.1246             0.1056   -0.01898 0.2529 0.9583
+Central-Occipital          0.06289            0.08173    0.01884 0.2765 0.9583
+ Frontal-Parietal           0.1336             0.1203   -0.01323 0.3677 0.9583
+Temporal-Temporal           0.1176             0.1512    0.03359 0.3823 0.9583
+
+Gamma: raw p<0.05 ROI pairs=0, FDR q<0.05 ROI pairs=0
+  No raw-significant ROI pairs; showing 5 smallest p-values.
+         roi_pair  mean_unassisted  mean_llm_assisted  mean_diff      p  q_fdr
+Central-Occipital          0.05205            0.07576    0.02372 0.1661 0.9412
+  Frontal-Frontal           0.2452             0.2196   -0.02559 0.2039 0.9412
+  Frontal-Central           0.1086            0.09243   -0.01621 0.2227 0.9412
+Temporal-Temporal          0.09167             0.1327    0.04105 0.2997 0.9412
+ Central-Temporal           0.1179             0.1038    -0.0141 0.3167 0.9412
+
+DONE. Figures saved to: /Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/subset_sensitivity_2026-10-21/case_06_old_mask_111/Whole Session/wholesession_connectivity_stats

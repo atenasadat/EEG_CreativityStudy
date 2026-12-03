@@ -7,7 +7,8 @@ Reads the already-computed dDTF windows at
 For each (band, pathway):
   - keep only participants who have BOTH treatment and control data in the dataset
   - per-participant mean dDTF across the stages they contributed to, within each condition
-  - paired Wilcoxon treatment vs control, FDR across the 12 tests
+  - paired Wilcoxon treatment vs control, FDR across all 18 tests (theta/alpha/beta) and, as q_*_ta12,
+    across the 12 theta/alpha tests of Table 2
   - also fit the paper's LRT mixed model with safe reindex + dropna so missing
     (participant, stage, condition) cells drop out instead of crashing
 
@@ -114,13 +115,17 @@ def analyze(tag):
                          p_paired=p_paired))
 
     df_rows = pd.DataFrame(rows)
-    # FDR across the pathways where we have a p
+    df_rows['band'] = df_rows['pathway'].str.split(' ').str[0]
+    # FDR families: q_* = all pathways (theta/alpha/beta, 18);
+    # q_*_ta12 = theta + alpha only (the 12 of v7/v8 Table 2, so those numbers stay comparable)
+    families = {'': df_rows['pathway'].notna(), '_ta12': df_rows['band'].isin(['Theta', 'Alpha'])}
     for col in ('p_paired', 'p_paper'):
-        valid = df_rows[col].notna() if col in df_rows else pd.Series([False] * len(df_rows))
-        q = np.full(len(df_rows), np.nan)
-        if valid.any():
-            q[valid.values] = rs.fdr_bh(df_rows.loc[valid, col].values)
-        df_rows['q_' + col.split('_', 1)[1]] = q
+        for suffix, fam in families.items():
+            valid = (df_rows[col].notna() & fam) if col in df_rows else pd.Series([False] * len(df_rows))
+            q = np.full(len(df_rows), np.nan)
+            if valid.any():
+                q[valid.values] = rs.fdr_bh(df_rows.loc[valid, col].values)
+            df_rows['q_' + col.split('_', 1)[1] + suffix] = q
     return dict(tag=tag, N=N_total, stats=df_rows.round(5).to_dict(orient='records'),
                 pids_used=list(sorted(pm.dropna(how='any', subset=[(feats[0], 'control'), (feats[0], 'treatment')]).index)) if feats else [])
 

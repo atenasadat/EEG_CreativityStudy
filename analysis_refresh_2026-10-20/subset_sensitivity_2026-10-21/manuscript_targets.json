@@ -1,0 +1,137 @@
+{
+  "source": "Paper/main.tex",
+  "sha256": "314576747305b6c3e488fe5be2f18bfcd4da721ca001eaf738d39398b7d2e7ff",
+  "targets": [
+    {
+      "id": "aha_count",
+      "test": "paired count",
+      "direction": "control > treatment",
+      "p_type": "p",
+      "threshold": 0.05
+    },
+    {
+      "id": "aha_rate",
+      "test": "paired rate per 10 minutes",
+      "direction": "control > treatment",
+      "p_type": "p",
+      "threshold": 0.05
+    },
+    {
+      "id": "erp_cluster",
+      "test": "pre-insight F3/C3/P3 cluster overlapping -450 to -297 ms",
+      "direction": "treatment > control",
+      "p_type": "cluster_p",
+      "threshold": 0.05
+    },
+    {
+      "id": "parietal_theta",
+      "test": "4-8 Hz; 0-4 s",
+      "direction": "treatment > control",
+      "p_type": "p_fdr",
+      "threshold": 0.05
+    },
+    {
+      "id": "frontal_alpha",
+      "test": "8-13 Hz; 0-1 s",
+      "direction": "control > treatment",
+      "p_type": "p_fdr",
+      "threshold": 0.05
+    },
+    {
+      "id": "posterior_alpha_early",
+      "test": "AI use; 30-50% session",
+      "direction": "AI > No AI",
+      "p_type": "cluster_p_fdr",
+      "threshold": 0.05
+    },
+    {
+      "id": "posterior_alpha_late",
+      "test": "AI use; 60-80% session",
+      "direction": "AI < No AI",
+      "p_type": "cluster_p_fdr",
+      "threshold": 0.05
+    },
+    {
+      "id": "implementation_alpha_early",
+      "test": "Implementation; 30-50% session",
+      "direction": "AI > No AI",
+      "p_type": "p_fdr",
+      "threshold": 0.05
+    },
+    {
+      "id": "implementation_alpha_late",
+      "test": "Implementation; 60-80% session",
+      "direction": "AI < No AI",
+      "p_type": "p_fdr",
+      "threshold": 0.05
+    },
+    {
+      "id": "dat_gamma",
+      "test": "DAT vs preparatory frontal-temporal gamma difference",
+      "direction": "positive tau",
+      "p_type": "tau_p",
+      "threshold": 0.05
+    },
+    {
+      "id": "rest_alpha_control",
+      "test": "event relative PSD; baseline vs unassisted",
+      "direction": "baseline > unassisted",
+      "p_type": "p_fdr",
+      "threshold": 0.05
+    },
+    {
+      "id": "rest_alpha_treatment",
+      "test": "event relative PSD; baseline vs assisted",
+      "direction": "baseline > assisted",
+      "p_type": "p_fdr",
+      "threshold": 0.05
+    },
+    {
+      "id": "ddtf_Alpha_Parietal_Occipital",
+      "test": "Alpha Parietal->Occipital; Wallas mixed-model condition effect",
+      "direction": "treatment < control",
+      "p_type": "p_fdr_all",
+      "threshold": 0.05
+    },
+    {
+      "id": "ddtf_Theta_Parietal_Occipital",
+      "test": "Theta Parietal->Occipital; Wallas mixed-model condition effect",
+      "direction": "treatment < control",
+      "p_type": "p_fdr_all",
+      "threshold": 0.05
+    },
+    {
+      "id": "ddtf_Alpha_Occipital_Frontal",
+      "test": "Alpha Occipital->Frontal; Wallas mixed-model condition effect",
+      "direction": "treatment < control",
+      "p_type": "p_fdr_all",
+      "threshold": 0.05
+    },
+    {
+      "id": "ddtf_Alpha_Occipital_Parietal",
+      "test": "Alpha Occipital->Parietal; Wallas mixed-model condition effect",
+      "direction": "treatment < control",
+      "p_type": "p_fdr_all",
+      "threshold": 0.05
+    },
+    {
+      "id": "ddtf_Theta_Occipital_Parietal",
+      "test": "Theta Occipital->Parietal; Wallas mixed-model condition effect",
+      "direction": "treatment < control",
+      "p_type": "p_fdr_all",
+      "threshold": 0.05
+    },
+    {
+      "id": "ddtf_Theta_Occipital_Frontal",
+      "test": "Theta Occipital->Frontal; Wallas mixed-model condition effect",
+      "direction": "treatment < control",
+      "p_type": "p_fdr_all",
+      "threshold": 0.05
+    }
+  ],
+  "excluded_unavailable_analysis": "Non-insight control, previously excluded at user request",
+  "interpretation": "Exhaustive exploratory sensitivity analysis; retain all results and do not stop at a favorable result.",
+  "file_removal_definition": "Replace selected postcleaning5 recordings with their original postcleaning1 versions; never exclude recordings or participants.",
+  "search_order": "0 replacements (baseline), then 1 through 8 old-file replacements; combinations, not order-dependent permutations.",
+  "screening": "All 256 combinations receive the six necessary theta/alpha tests. Combinations failing these cannot recover all 18 manuscript claims. Remaining main tests are run on surviving combinations in order."
+}

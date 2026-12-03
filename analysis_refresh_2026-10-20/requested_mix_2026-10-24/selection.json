@@ -1,0 +1,16 @@
+{
+  "date": "2026-10-24",
+  "n_sessions": 76,
+  "n_participants": 19,
+  "overrides": {
+    "P20_control_A2": "P20_control_A2_postcleaning5",
+    "P20_control_B1": "P20_control_B1_postcleaning5",
+    "P20_treatment_A4": "P20_treatment_A4_postcleaning5",
+    "P20_treatment_B2": "P20_treatment_B2_postcleaning5",
+    "P11_control_A2": "P11_control_A2_postcleaning5",
+    "P13_control_B3": "P13_control_B3_postcleaning6",
+    "P6_treatment_B3": "P6_treatment_B3_postcleaning6"
+  },
+  "p13_condition_confirmed": true,
+  "note": "P13 source SET/FDT renamed from treatment to the user-confirmed control B3 identity. P11 control B1, treatment A3 and treatment B3 revert to original postcleaning1."
+}

@@ -1,0 +1,82 @@
+
+WHOLE-SESSION PSD
+Matched subjects/files: N=17
+Baseline correction first: baseline-file channel mean is subtracted from task EEG.
+
+[1/17] P3: loading whole-session files
+  baseline source: P3: fallback baseline 0.000-10.020s before first trigger 5@10.020s
+  PSD extracted
+
+[2/17] P4: loading whole-session files
+  baseline source: P4_baseline_ICA.set
+  PSD extracted
+
+[3/17] P5: loading whole-session files
+  baseline source: P5_baseline_ICA.set
+  PSD extracted
+
+[4/17] P6: loading whole-session files
+  baseline source: P6_baseline_ICA.set
+  PSD extracted
+
+[5/17] P7: loading whole-session files
+  baseline source: P7_baseline_ICA.set
+  PSD extracted
+
+[6/17] P9: loading whole-session files
+  baseline source: P9_baseline_ICA.set
+  PSD extracted
+
+[7/17] P10: loading whole-session files
+  baseline source: P10_baseline_ICA_interpolated.set
+  PSD extracted
+
+[8/17] P12: loading whole-session files
+  baseline source: P12: fallback baseline 2.807-36.007s after beginning trigger 1@2.807s before 2@36.007s
+  PSD extracted
+
+[9/17] P13: loading whole-session files
+  baseline source: P13_baseline_ICA.set
+  PSD extracted
+
+[10/17] P14: loading whole-session files
+  baseline source: P14_baseline_ICA.set
+  PSD extracted
+
+[11/17] P15: loading whole-session files
+  baseline source: P15_baseline_ICA_interpolated.set
+  PSD extracted
+
+[12/17] P16: loading whole-session files
+  baseline source: P16_baseline_ICA.set
+  PSD extracted
+
+[13/17] P17: loading whole-session files
+  baseline source: P17_baseline_ICA.set
+  PSD extracted
+
+[14/17] P18: loading whole-session files
+  baseline source: P18_baseline_ICA.set
+  PSD extracted
+
+[15/17] P21: loading whole-session files
+  baseline source: P21_baseline_ICA.set
+  PSD extracted
+
+[16/17] P22: loading whole-session files
+  baseline source: P22_baseline_ICA.set
+  PSD extracted
+
+[17/17] P23: loading whole-session files
+  baseline source: P23_baseline_ICA_interpolated.set
+  PSD extracted
+
+PSD band condition tests:
+ band  n  mean_unassisted_db  mean_llm_assisted_db  mean_diff_db       W      p  q_fdr
+Delta 17             -0.3948               -1.3458       -0.9509 58.0000 0.4038 0.5047
+Theta 17             -0.1937               -0.8823       -0.6887 62.0000 0.5171 0.5171
+Alpha 17             -1.9108               -2.6275       -0.7166 48.0000 0.1901 0.5047
+ Beta 17             -0.2987               -0.7918       -0.4932 56.0000 0.3529 0.5047
+Gamma 17              0.5074               -0.0377       -0.5451 57.0000 0.3778 0.5047
+
+DONE. Outputs saved to: /Users/athenasaghi/VSProjects/EEG_CreativityStudy/analysis_refresh_2026-10-20/excluded_p11_p20_2026-10-21/Whole Session/wholesession_psd_stats

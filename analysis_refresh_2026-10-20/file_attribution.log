@@ -1,0 +1,101 @@
+TFR 1 / 76 P15_control_B1
+TFR 2 / 76 P7_treatment_B3
+TFR 3 / 76 P4_control_A1
+TFR 4 / 76 P14_treatment_B1
+TFR 5 / 76 P4_control_B4
+TFR 6 / 76 P7_control_B4
+TFR 7 / 76 P10_control_A3
+TFR 8 / 76 P13_control_B3
+TFR 9 / 76 P6_treatment_A4
+TFR 10 / 76 P21_control_A3
+TFR 11 / 76 P22_treatment_A2
+TFR 12 / 76 P23_treatment_B4
+TFR 13 / 76 P13_control_A2
+TFR 14 / 76 P15_treatment_B2
+TFR 15 / 76 P22_treatment_B3
+TFR 16 / 76 P12_treatment_A4
+TFR 17 / 76 P10_control_B2
+TFR 18 / 76 P6_treatment_B3
+TFR 19 / 76 P14_treatment_A2
+TFR 20 / 76 P18_treatment_B3
+TFR 21 / 76 P18_control_A3
+TFR 22 / 76 P9_control_A3
+TFR 23 / 76 P18_treatment_A2
+TFR 24 / 76 P18_control_B2
+TFR 25 / 76 P12_treatment_B3
+TFR 26 / 76 P21_control_B1
+TFR 27 / 76 P22_control_A1
+TFR 28 / 76 P13_treatment_B1
+TFR 29 / 76 P15_control_A2
+TFR 30 / 76 P7_treatment_A4
+TFR 31 / 76 P23_treatment_A2
+TFR 32 / 76 P16_control_A2
+TFR 33 / 76 P7_control_A2
+TFR 34 / 76 P16_control_B3
+TFR 35 / 76 P22_control_B4
+TFR 36 / 76 P13_treatment_A4
+TFR 37 / 76 P9_control_B3
+TFR 38 / 76 P15_treatment_A4
+TFR 39 / 76 P6_control_A2
+TFR 40 / 76 P20_treatment_B2
+TFR 41 / 76 P21_treatment_A4
+TFR 42 / 76 P17_control_A2
+TFR 43 / 76 P12_control_B1
+TFR 44 / 76 P5_control_A2
+TFR 45 / 76 P11_treatment_B3
+TFR 46 / 76 P4_treatment_A4
+TFR 47 / 76 P5_control_B3
+TFR 48 / 76 P16_treatment_A4
+TFR 49 / 76 P3_control_B4
+TFR 50 / 76 P3_treatment_B3
+TFR 51 / 76 P17_control_A3
+TFR 52 / 76 P9_treatment_B2
+TFR 53 / 76 P11_control_B1
+TFR 54 / 76 P11_treatment_A3
+TFR 55 / 76 P23_control_A1
+TFR 56 / 76 P20_control_B1
+TFR 57 / 76 P14_control_A4
+TFR 58 / 76 P10_treatment_B3
+TFR 59 / 76 P17_treatment_B1
+TFR 60 / 76 P20_treatment_A4
+TFR 61 / 76 P3_control_A3
+TFR 62 / 76 P23_control_B3
+TFR 63 / 76 P5_treatment_A1
+TFR 64 / 76 P10_treatment_A2
+TFR 65 / 76 P6_control_B1
+TFR 66 / 76 P9_treatment_A4
+TFR 67 / 76 P20_control_A2
+TFR 68 / 76 P4_treatment_B3
+TFR 69 / 76 P11_control_A2
+TFR 70 / 76 P16_treatment_B2
+TFR 71 / 76 P17_treatment_A1
+TFR 72 / 76 P21_treatment_B2
+TFR 73 / 76 P14_control_B4
+TFR 74 / 76 P5_treatment_B4
+TFR 75 / 76 P3_treatment_A4
+TFR 76 / 76 P12_control_A3
+TFR updated P11_control_A2
+TFR updated P11_control_B1
+TFR updated P11_treatment_A3
+TFR updated P11_treatment_B3
+TFR updated P20_control_A2
+TFR updated P20_control_B1
+TFR updated P20_treatment_A4
+TFR updated P20_treatment_B2
+ALPHA []
+ALPHA ['P20_treatment_B2']
+ALPHA ['P20_treatment_A4']
+ALPHA ['P20_treatment_A4', 'P20_treatment_B2']
+ALPHA ['P11_treatment_B3']
+ALPHA ['P11_treatment_B3', 'P20_treatment_B2']
+ALPHA ['P11_treatment_B3', 'P20_treatment_A4']
+ALPHA ['P11_treatment_B3', 'P20_treatment_A4', 'P20_treatment_B2']
+ALPHA ['P11_treatment_A3']
+ALPHA ['P11_treatment_A3', 'P20_treatment_B2']
+ALPHA ['P11_treatment_A3', 'P20_treatment_A4']
+ALPHA ['P11_treatment_A3', 'P20_treatment_A4', 'P20_treatment_B2']
+ALPHA ['P11_treatment_A3', 'P11_treatment_B3']
+ALPHA ['P11_treatment_A3', 'P11_treatment_B3', 'P20_treatment_B2']
+ALPHA ['P11_treatment_A3', 'P11_treatment_B3', 'P20_treatment_A4']
+ALPHA ['P11_treatment_A3', 'P11_treatment_B3', 'P20_treatment_A4', 'P20_treatment_B2']
+VALIDATED [{'version': 'original', 'theta_p_fdr': 0.0301513671875, 'alpha_clusters_reproduced': 4}, {'version': 'updated', 'theta_p_fdr': 0.12054443359375, 'alpha_clusters_reproduced': 2}]
